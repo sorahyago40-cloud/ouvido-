@@ -7,37 +7,40 @@ import { heroImage, modules, testimonials, benefits } from '@/lib/data';
 export default async function Home() {
   return (
     <div className="space-y-16 md:space-y-24">
-      <section className="text-center pt-8 md:pt-16">
-        <h1 className="text-4xl md:text-6xl font-black uppercase tracking-tighter drop-shadow-lg">
-          Aprenda a Tocar Violão <br />
-          <span className="text-primary">de Ouvido</span>
-        </h1>
-        <p className="mt-6 text-lg md:text-xl max-w-3xl mx-auto text-muted-foreground">
-          Descubra o método simples e direto para tirar músicas de ouvido no violão, mesmo que você esteja começando do zero.
-        </p>
-        <div className="mt-10 flex flex-col sm:flex-row gap-4 justify-center">
-          <Button asChild size="lg" className="bg-primary hover:bg-primary/90 text-primary-foreground font-bold text-lg">
-            <Link href="#method">
-              Quero Aprender Agora
-            </Link>
-          </Button>
-          <Button asChild size="lg" variant="outline" className="border-primary text-primary hover:bg-primary/10 hover:text-primary font-bold text-lg">
-              <Link href="#testimonials">
+      <section className="pt-8 md:pt-16">
+        <div className="grid md:grid-cols-2 gap-8 items-center">
+          <div className="space-y-6 text-center md:text-left">
+            <h1 className="text-4xl md:text-6xl font-black uppercase tracking-tighter drop-shadow-lg">
+              Cansado de Depender de <span className="text-primary">Cifras?</span>
+            </h1>
+            <p className="mt-6 text-lg md:text-xl max-w-2xl mx-auto md:mx-0 text-muted-foreground">
+              Descubra o Método Que Músicos Profissionais Gostariam de Saber No Início - Toque Qualquer Música de Ouvido!
+            </p>
+            <div className="mt-10 flex flex-col sm:flex-row gap-4 justify-center md:justify-start">
+              <Button asChild size="lg" className="bg-primary hover:bg-primary/90 text-primary-foreground font-bold text-lg">
+                <Link href="#method">
+                  Quero Aprender Agora
+                </Link>
+              </Button>
+              <Button asChild size="lg" variant="outline" className="border-primary text-primary hover:bg-primary/10 hover:text-primary font-bold text-lg">
+                <Link href="#testimonials">
                   Ver Depoimentos
-              </Link>
-          </Button>
-        </div>
-         <div className="mt-12 w-full max-w-4xl mx-auto rounded-lg overflow-hidden shadow-2xl">
-            <div className="relative aspect-video">
-                 <Image
-                    src={heroImage.imageUrl}
-                    alt={heroImage.description}
-                    fill
-                    priority
-                    className="object-cover"
-                    data-ai-hint={heroImage.imageHint}
-                />
+                </Link>
+              </Button>
             </div>
+          </div>
+          <div className="mt-12 md:mt-0 w-full max-w-md mx-auto md:max-w-none">
+            <div className="relative aspect-square">
+              <Image
+                src={heroImage.imageUrl}
+                alt={heroImage.description}
+                fill
+                priority
+                className="object-contain"
+                data-ai-hint={heroImage.imageHint}
+              />
+            </div>
+          </div>
         </div>
       </section>
 

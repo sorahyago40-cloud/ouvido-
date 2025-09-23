@@ -2,9 +2,9 @@
   "placeholderImages": [
     {
       "id": "hero-banner",
-      "description": "A person playing an acoustic guitar.",
-      "imageUrl": "https://images.unsplash.com/photo-1510915228340-29c85a43dcfe?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxhY291c3RpYyUyMGd1aXRhcnxlbnwwfHx8fDE3NTg3MDM1Mjd8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "acoustic guitar"
+      "description": "An illustration of an ear surrounded by various musical instruments like guitars, a keyboard, and a saxophone, representing learning music by ear.",
+      "imageUrl": "https://images.unsplash.com/photo-1550291652-6ea9114a47b1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxtdXNpY2FsJTIwaW5zdHJ1bWVudHMlMjBlYXJ8ZW58MHx8fHwxNzU4NzA0MTU3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "ear instruments"
     },
     {
       "id": "avatar-1",
