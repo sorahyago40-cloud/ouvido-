@@ -1,46 +1,28 @@
 {
   "placeholderImages": [
     {
-      "id": "electronics-1",
-      "description": "A modern smartphone on a desk.",
-      "imageUrl": "https://images.unsplash.com/photo-1575543419095-0b090628213f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8c21hcnRwaG9uZSUyMGRlc2t8ZW58MHx8fHwxNzU4NjIwMzIwfDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "smartphone desk"
-    },
-    {
-      "id": "electronics-2",
-      "description": "A sleek laptop open on a wooden table.",
-      "imageUrl": "https://images.unsplash.com/photo-1519412373454-49c4308ca680?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxsYXB0b3AlMjB0YWJsZXxlbnwwfHx8fDE3NTg2NDE4NTV8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "laptop table"
-    },
-    {
-      "id": "clothing-1",
-      "description": "A stylish leather jacket hanging on a rack.",
-      "imageUrl": "https://images.unsplash.com/photo-1551794840-8ae3b9c181f8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxsZWF0aGVyJTIwamFja2V0fGVufDB8fHx8MTc1ODU4MjczM3ww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "leather jacket"
-    },
-    {
-      "id": "clothing-2",
-      "description": "A pair of brand new sneakers.",
-      "imageUrl": "https://images.unsplash.com/photo-1662037131816-aa2d7245166c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxzbmVha2VycyUyMHNob2VzfGVufDB8fHx8MTc1ODU5Mzc1N3ww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "sneakers shoes"
-    },
-    {
-      "id": "food-1",
-      "description": "A gourmet burger with fries.",
-      "imageUrl": "https://images.unsplash.com/photo-1629148462972-98019342a52b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxnb3VybWV0JTIwYnVyZ2VyfGVufDB8fHx8MTc1ODU4ODgwOXww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "gourmet burger"
-    },
-    {
-      "id": "food-2",
-      "description": "A box of assorted artisan chocolates.",
-      "imageUrl": "https://images.unsplash.com/photo-1621134283184-5e7881013013?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxhcnRpc2FuJTIwY2hvY29sYXRlc3xlbnwwfHx8fDE3NTg2NjI5NjZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "artisan chocolates"
-    },
-    {
       "id": "hero-banner",
-      "description": "A vibrant shopping scene.",
-      "imageUrl": "https://images.unsplash.com/photo-1676616049252-1bf84d211cf8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8c2hvcHBpbmclMjBzYWxlfGVufDB8fHx8MTc1ODU4NDY5Mnww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "shopping sale"
+      "description": "A person playing an acoustic guitar.",
+      "imageUrl": "https://images.unsplash.com/photo-1510915228340-29c85a43dcfe?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxhY291c3RpYyUyMGd1aXRhcnxlbnwwfHx8fDE3NTg3MDM1Mjd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "acoustic guitar"
+    },
+    {
+      "id": "avatar-1",
+      "description": "Portrait of a smiling man.",
+      "imageUrl": "https://images.unsplash.com/photo-1715029005043-e88d219a3c48?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxtYW4lMjBwb3J0cmFpdHxlbnwwfHx8fDE3NTg1ODI4MTZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "man portrait"
+    },
+    {
+      "id": "avatar-2",
+      "description": "Portrait of a smiling woman.",
+      "imageUrl": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8d29tYW4lMjBwb3J0cmFpdHxlbnwwfHx8fDE3NTg2NDA3Mzh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "woman portrait"
+    },
+    {
+      "id": "avatar-3",
+      "description": "Portrait of a person.",
+      "imageUrl": "https://images.unsplash.com/flagged/photo-1595514191830-3e96a518989b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxwZXJzb24lMjBwb3J0cmFpdHxlbnwwfHx8fDE3NTg1ODUxMDl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person portrait"
     }
   ]
 }

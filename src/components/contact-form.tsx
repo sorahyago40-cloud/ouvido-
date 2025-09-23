@@ -13,7 +13,7 @@ import { Card, CardContent, CardFooter, CardHeader, CardTitle } from "./ui/card"
 function SubmitButton() {
   const { pending } = useFormStatus();
   return (
-    <Button type="submit" disabled={pending} className="w-full">
+    <Button type="submit" disabled={pending} className="w-full font-bold">
       {pending ? "Enviando..." : "Enviar Mensagem"}
     </Button>
   );
@@ -42,7 +42,7 @@ export default function ContactForm() {
   }, [state, toast]);
 
   return (
-    <Card className="shadow-lg">
+    <Card className="shadow-lg bg-card border border-border/50">
         <CardHeader>
             <CardTitle>Formulário de Contato</CardTitle>
         </CardHeader>
@@ -50,17 +50,17 @@ export default function ContactForm() {
             <CardContent className="space-y-6">
                 <div className="space-y-2">
                     <Label htmlFor="name">Nome</Label>
-                    <Input id="name" name="name" placeholder="Seu nome completo" required />
+                    <Input id="name" name="name" placeholder="Seu nome completo" required className="bg-background" />
                     {state.errors?.name && <p className="text-sm text-destructive">{state.errors.name[0]}</p>}
                 </div>
                 <div className="space-y-2">
                     <Label htmlFor="email">Email</Label>
-                    <Input id="email" name="email" type="email" placeholder="seu.email@exemplo.com" required />
+                    <Input id="email" name="email" type="email" placeholder="seu.email@exemplo.com" required className="bg-background"/>
                     {state.errors?.email && <p className="text-sm text-destructive">{state.errors.email[0]}</p>}
                 </div>
                 <div className="space-y-2">
                     <Label htmlFor="message">Mensagem</Label>
-                    <Textarea id="message" name="message" placeholder="Escreva sua mensagem aqui..." required minLength={10} rows={5} />
+                    <Textarea id="message" name="message" placeholder="Escreva sua dúvida ou mensagem aqui..." required minLength={10} rows={5} className="bg-background"/>
                     {state.errors?.message && <p className="text-sm text-destructive">{state.errors.message[0]}</p>}
                 </div>
             </CardContent>
