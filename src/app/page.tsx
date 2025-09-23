@@ -7,13 +7,23 @@ import { heroImage, modules, testimonials, benefits } from '@/lib/data';
 export default async function Home() {
   return (
     <div className="space-y-16 md:space-y-24">
-      <section className="pt-8 md:pt-16">
-        <div className="text-center">
+      <section className="relative pt-16 md:pt-24 lg:pt-32 pb-16 md:pb-24 lg:pb-32 flex items-center justify-center text-center text-white rounded-lg overflow-hidden">
+        <div className="absolute inset-0">
+          <Image
+            src={heroImage.imageUrl}
+            alt={heroImage.description}
+            fill
+            className="object-cover"
+            priority
+          />
+          <div className="absolute inset-0 bg-black/60" />
+        </div>
+        <div className="relative z-10 p-4">
           <div className="space-y-6">
             <h1 className="text-4xl md:text-6xl font-black uppercase tracking-tighter drop-shadow-lg">
               Cansado de Depender de <span className="text-primary">Cifras?</span>
             </h1>
-            <p className="mt-6 text-lg md:text-xl max-w-2xl mx-auto text-muted-foreground">
+            <p className="mt-6 text-lg md:text-xl max-w-2xl mx-auto">
               Descubra o Método Que Músicos Profissionais Gostariam de Saber No Início - Toque Qualquer Música de Ouvido!
             </p>
             <div className="mt-10 flex flex-col sm:flex-row gap-4 justify-center">
@@ -22,7 +32,7 @@ export default async function Home() {
                   Quero Aprender Agora
                 </Link>
               </Button>
-              <Button asChild size="lg" variant="outline" className="border-primary text-primary hover:bg-primary/10 hover:text-primary font-bold text-lg">
+              <Button asChild size="lg" variant="outline" className="border-primary text-primary-foreground hover:bg-primary/10 hover:text-primary-foreground font-bold text-lg">
                 <Link href="#testimonials">
                   Ver Depoimentos
                 </Link>
