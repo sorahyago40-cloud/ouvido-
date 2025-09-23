@@ -7,7 +7,7 @@ import { heroImage, modules, testimonials, benefits } from '@/lib/data';
 export default async function Home() {
   return (
     <>
-      <section className="relative w-full flex items-center justify-center text-center text-white overflow-hidden" style={{ minHeight: 'calc(100vh - 80px)'}}>
+      <section className="relative w-full flex items-end justify-center text-center text-white overflow-hidden" style={{ height: '100vh' }}>
         <div className="absolute inset-0">
           <Image
             src={heroImage.imageUrl}
@@ -19,7 +19,7 @@ export default async function Home() {
           />
           <div className="absolute inset-0 bg-black/60" />
         </div>
-        <div className="relative z-10 p-4">
+        <div className="relative z-10 p-4 mb-16 md:mb-20">
           <div className="space-y-6">
             <h1 className="text-4xl md:text-6xl font-black uppercase tracking-tighter drop-shadow-lg">
               Cansado de Depender de <span className="text-primary">Cifras?</span>
