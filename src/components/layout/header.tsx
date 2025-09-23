@@ -37,9 +37,9 @@ export default function Header() {
             ))}
           </nav>
 
-          <div className="hidden md:flex">
+          <div className="hidden md:flex justify-center">
              <Button asChild className="bg-primary hover:bg-primary/90 text-primary-foreground font-bold">
-                <Link href="#">Quero Começar</Link>
+                <Link href="#method">Quero Aprender Agora</Link>
              </Button>
           </div>
 
@@ -78,7 +78,7 @@ export default function Header() {
                   </div>
                    <div className="mt-auto">
                      <Button asChild className="w-full bg-primary hover:bg-primary/90 text-primary-foreground font-bold">
-                        <Link href="#">Quero Começar</Link>
+                        <Link href="#method">Quero Aprender Agora</Link>
                     </Button>
                   </div>
                 </nav>

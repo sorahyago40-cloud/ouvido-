@@ -33,11 +33,6 @@ export default async function Home() {
                   Quero Aprender Agora
                 </Link>
               </Button>
-              <Button asChild size="lg" variant="outline" className="border-primary text-primary-foreground hover:bg-primary/10 hover:text-primary-foreground font-bold text-lg">
-                <Link href="#testimonials">
-                  Ver Depoimentos
-                </Link>
-              </Button>
             </div>
           </div>
         </div>
