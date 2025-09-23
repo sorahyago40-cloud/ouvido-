@@ -8,15 +8,15 @@ export default async function Home() {
   return (
     <div className="space-y-16 md:space-y-24">
       <section className="pt-8 md:pt-16">
-        <div className="grid md:grid-cols-2 gap-8 items-center">
-          <div className="space-y-6 text-center md:text-left">
+        <div className="text-center">
+          <div className="space-y-6">
             <h1 className="text-4xl md:text-6xl font-black uppercase tracking-tighter drop-shadow-lg">
               Cansado de Depender de <span className="text-primary">Cifras?</span>
             </h1>
-            <p className="mt-6 text-lg md:text-xl max-w-2xl mx-auto md:mx-0 text-muted-foreground">
+            <p className="mt-6 text-lg md:text-xl max-w-2xl mx-auto text-muted-foreground">
               Descubra o Método Que Músicos Profissionais Gostariam de Saber No Início - Toque Qualquer Música de Ouvido!
             </p>
-            <div className="mt-10 flex flex-col sm:flex-row gap-4 justify-center md:justify-start">
+            <div className="mt-10 flex flex-col sm:flex-row gap-4 justify-center">
               <Button asChild size="lg" className="bg-primary hover:bg-primary/90 text-primary-foreground font-bold text-lg">
                 <Link href="#method">
                   Quero Aprender Agora
@@ -27,18 +27,6 @@ export default async function Home() {
                   Ver Depoimentos
                 </Link>
               </Button>
-            </div>
-          </div>
-          <div className="mt-12 md:mt-0 w-full max-w-md mx-auto md:max-w-none">
-            <div className="relative aspect-square">
-              <Image
-                src={heroImage.imageUrl}
-                alt={heroImage.description}
-                fill
-                priority
-                className="object-contain"
-                data-ai-hint={heroImage.imageHint}
-              />
             </div>
           </div>
         </div>
