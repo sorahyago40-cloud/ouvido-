@@ -15,6 +15,7 @@ export default async function Home() {
             fill
             className="object-cover"
             priority
+            data-ai-hint={heroImage.imageHint}
           />
           <div className="absolute inset-0 bg-black/60" />
         </div>
