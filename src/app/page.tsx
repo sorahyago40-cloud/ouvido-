@@ -1,8 +1,8 @@
 import Image from 'next/image';
 import Link from 'next/link';
 import { Button } from '@/components/ui/button';
-import { Check, Music, Star } from 'lucide-react';
-import { heroImage, modules, testimonials } from '@/lib/data';
+import { Star } from 'lucide-react';
+import { heroImage, modules, testimonials, benefits } from '@/lib/data';
 
 export default async function Home() {
   return (
@@ -70,6 +70,26 @@ export default async function Home() {
                 <h3 className="text-2xl font-bold text-primary">{module.title}: <span className="text-foreground">{module.subtitle}</span></h3>
                 <p className="mt-3 text-muted-foreground">{module.description}</p>
               </div>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      <section>
+        <div className="text-center mb-12">
+          <h2 className="text-3xl md:text-4xl font-bold">
+            Com esse <span className="text-primary">MATERIAL</span> você terá!
+          </h2>
+        </div>
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-6xl mx-auto">
+          {benefits.map((benefit, index) => (
+            <div key={index} className={`rounded-xl p-8 text-center flex flex-col items-center justify-center
+              ${[0, 1, 4, 5].includes(index) ? 'bg-primary/20' : 'bg-card'}`}>
+              <div className="mb-4">
+                <Star className={`w-10 h-10 ${[0, 1, 4, 5].includes(index) ? 'text-primary' : 'text-primary/50'}`} fill="currentColor" />
+              </div>
+              <h3 className="text-xl font-bold uppercase">{benefit.title}</h3>
+              <p className="mt-2 text-muted-foreground">{benefit.description}</p>
             </div>
           ))}
         </div>

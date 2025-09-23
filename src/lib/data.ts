@@ -103,3 +103,35 @@ export const modules: Module[] = [
     imageHint: 'music community'
   }
 ];
+
+export type Benefit = {
+  title: string;
+  description: string;
+};
+
+export const benefits: Benefit[] = [
+    {
+        title: 'TOQUE QUALQUER MÚSICA SEM DEPENDER DE CIFRA OU PARTITURA.',
+        description: 'Chega de buscar acordes no Google a cada nova música.',
+    },
+    {
+        title: 'DESENVOLVA O OUVIDO MUSICAL MESMO QUE VOCÊ ACHE QUE "NÃO NASCEU COM ISSO".',
+        description: 'Ouvir, entender e tocar — tudo isso pode ser treinado.',
+    },
+    {
+        title: 'FUNCIONA PARA QUALQUER INSTRUMENTO.',
+        description: 'Violão, teclado, flauta, sax, gaita... o método é universal.',
+    },
+    {
+        title: 'GANHE INDEPENDÊNCIA COMO MÚSICO.',
+        description: 'Tocar de ouvido significa liberdade: você não depende mais de ninguém.',
+    },
+    {
+        title: 'MELHORE SUA CRIATIVIDADE E IMPROVISO.',
+        description: 'Quando o ouvido se desenvolve, o improviso flui com naturalidade.',
+    },
+    {
+        title: 'ENSINE SEUS ALUNOS DE FORMA MAIS PROFISSIONAL E MODERNA.',
+        description: 'Professores que ensinam percepção auditiva saem na frente.',
+    },
+];
