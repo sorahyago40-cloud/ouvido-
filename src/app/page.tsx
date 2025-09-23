@@ -53,7 +53,7 @@ export default async function Home() {
         
         <div className="max-w-4xl mx-auto space-y-8">
           {modules.map((module, index) => (
-            <div key={index} className="flex flex-col md:flex-row items-center bg-card p-6 rounded-lg border border-border/50 gap-6 md:gap-8">
+            <div key={index} className="flex flex-col md:flex-row items-center bg-card p-6 rounded-lg border gap-6 md:gap-8">
               <div className="md:w-1/3 w-full">
                 <div className="aspect-w-16 aspect-h-9 rounded-lg overflow-hidden">
                    <Image 
@@ -84,9 +84,9 @@ export default async function Home() {
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-6xl mx-auto">
           {benefits.map((benefit, index) => (
             <div key={index} className={`rounded-xl p-8 text-center flex flex-col items-center justify-center
-              ${[0, 1, 4, 5].includes(index) ? 'bg-primary/20' : 'bg-card'}`}>
+              ${[0, 1, 4, 5].includes(index) ? 'bg-primary/10' : 'bg-card'}`}>
               <div className="mb-4">
-                <Star className={`w-10 h-10 ${[0, 1, 4, 5].includes(index) ? 'text-primary' : 'text-primary/50'}`} fill="currentColor" />
+                <Star className={`w-10 h-10 ${[0, 1, 4, 5].includes(index) ? 'text-primary' : 'text-primary/80'}`} fill="currentColor" />
               </div>
               <h3 className="text-xl font-bold uppercase">{benefit.title}</h3>
               <p className="mt-2 text-muted-foreground">{benefit.description}</p>
@@ -101,7 +101,7 @@ export default async function Home() {
         </h2>
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
           {testimonials.map((testimonial, index) => (
-            <div key={index} className="bg-card p-6 rounded-lg border border-border/50 flex flex-col">
+            <div key={index} className="bg-card p-6 rounded-lg border flex flex-col">
               <div className="flex mb-4">
                   {[...Array(5)].map((_, i) => (
                     <Star key={i} className={`w-5 h-5 ${i < testimonial.rating ? 'text-primary fill-primary' : 'text-muted-foreground'}`} />

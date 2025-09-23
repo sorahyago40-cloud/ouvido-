@@ -19,7 +19,7 @@ export default function Header() {
   const pathname = usePathname();
 
   return (
-    <header className="bg-background/80 shadow-md sticky top-0 z-50 backdrop-blur-sm">
+    <header className="bg-card/80 shadow-md sticky top-0 z-50 backdrop-blur-sm border-b">
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-20">
           <div className="flex items-center space-x-4">
