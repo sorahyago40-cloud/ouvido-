@@ -1,8 +1,8 @@
 import Image from 'next/image';
 import Link from 'next/link';
 import { Button } from '@/components/ui/button';
-import { ArrowRight, Star, Music } from 'lucide-react';
-import { heroImage, testimonials } from '@/lib/data';
+import { Check, Music, Star } from 'lucide-react';
+import { heroImage, modules, testimonials } from '@/lib/data';
 
 export default async function Home() {
   return (
@@ -41,30 +41,41 @@ export default async function Home() {
         </div>
       </section>
 
-      <section id="method" className="text-center">
-         <h2 className="text-3xl md:text-4xl font-bold text-center mb-12">
-          O que você vai <span className="text-primary">aprender</span>?
-        </h2>
-        <div className="grid md:grid-cols-3 gap-8 max-w-5xl mx-auto">
-            <div className="bg-card p-6 rounded-lg border border-border/50 text-center">
-                <Music className="w-12 h-12 mx-auto text-primary mb-4" />
-                <h3 className="text-xl font-bold mb-2">Identificar Acordes</h3>
-                <p className="text-muted-foreground">Treine seu ouvido para reconhecer os acordes mais comuns em qualquer música.</p>
+      <section id="method" className="scroll-mt-20">
+        <div className="text-center mb-12">
+          <h2 className="text-3xl md:text-4xl font-bold">
+            <span className="text-primary">Tenha Acesso</span> a um Método Completo
+          </h2>
+          <p className="mt-4 text-lg text-muted-foreground max-w-3xl mx-auto">
+            Um passo a passo organizado para você destravar sua percepção musical e tocar qualquer música de ouvido.
+          </p>
+        </div>
+        
+        <div className="max-w-4xl mx-auto space-y-8">
+          {modules.map((module, index) => (
+            <div key={index} className="flex flex-col md:flex-row items-center bg-card p-6 rounded-lg border border-border/50 gap-6 md:gap-8">
+              <div className="md:w-1/3 w-full">
+                <div className="aspect-w-16 aspect-h-9 rounded-lg overflow-hidden">
+                   <Image 
+                    src={module.imageUrl} 
+                    alt={module.subtitle} 
+                    width={400}
+                    height={225}
+                    className="object-cover" 
+                    data-ai-hint={module.imageHint}
+                   />
+                </div>
+              </div>
+              <div className="md:w-2/3">
+                <h3 className="text-2xl font-bold text-primary">{module.title}: <span className="text-foreground">{module.subtitle}</span></h3>
+                <p className="mt-3 text-muted-foreground">{module.description}</p>
+              </div>
             </div>
-             <div className="bg-card p-6 rounded-lg border border-border/50 text-center">
-                <Music className="w-12 h-12 mx-auto text-primary mb-4" />
-                <h3 className="text-xl font-bold mb-2">Tirar Solos e Melodias</h3>
-                <p className="text-muted-foreground">Aprenda a identificar as notas de solos e melodias para reproduzi-las com perfeição.</p>
-            </div>
-             <div className="bg-card p-6 rounded-lg border border-border/50 text-center">
-                <Music className="w-12 h-12 mx-auto text-primary mb-4" />
-                <h3 className="text-xl font-bold mb-2">Entender a Estrutura</h3>
-                <p className="text-muted-foreground">Domine a estrutura das músicas para prever as sequências de acordes.</p>
-            </div>
+          ))}
         </div>
       </section>
 
-      <section id="testimonials">
+      <section id="testimonials" className="scroll-mt-20">
         <h2 className="text-3xl md:text-4xl font-bold text-center mb-12">
           O que os alunos estão <span className="text-primary">dizendo</span>
         </h2>
