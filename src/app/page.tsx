@@ -86,12 +86,12 @@ export default async function Home() {
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-6xl mx-auto">
           {benefits.map((benefit, index) => (
             <div key={index} className={`rounded-xl p-8 text-center flex flex-col items-center justify-center
-              ${[0, 1, 4, 5].includes(index) ? 'bg-primary/10' : 'bg-card'}`}>
+              ${[0, 1, 4, 5].includes(index) ? 'bg-primary text-primary-foreground' : 'bg-card'}`}>
               <div className="mb-4">
-                <Star className={`w-10 h-10 ${[0, 1, 4, 5].includes(index) ? 'text-primary' : 'text-primary/80'}`} fill="currentColor" />
+                <Star className={`w-10 h-10 ${[0, 1, 4, 5].includes(index) ? 'text-white' : 'text-primary/80'}`} fill="currentColor" />
               </div>
               <h3 className="text-xl font-bold uppercase">{benefit.title}</h3>
-              <p className="mt-2 text-muted-foreground">{benefit.description}</p>
+              <p className={`mt-2 ${[0, 1, 4, 5].includes(index) ? 'text-primary-foreground/80' : 'text-muted-foreground'}`}>{benefit.description}</p>
             </div>
           ))}
         </div>
