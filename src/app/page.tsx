@@ -3,10 +3,12 @@ import Link from 'next/link';
 import { Button } from '@/components/ui/button';
 import { CheckCircle } from 'lucide-react';
 import { heroContent, modules, ctaContent, bonuses, price, forWhom } from '@/lib/data';
+import CountdownTimer from '@/components/countdown-timer';
 
 export default async function Home() {
   return (
     <>
+      <CountdownTimer />
       {/* Hero Section */}
       <section className="relative w-full flex items-center justify-center text-center text-white overflow-hidden bg-primary py-32 md:py-48">
         <div className="absolute inset-0">
