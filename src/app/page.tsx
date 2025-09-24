@@ -11,13 +11,12 @@ export default async function Home() {
       <CountdownTimer />
       {/* Hero Section */}
       <section className="relative w-full">
-        <div className="relative w-full h-auto">
+        <div className="relative w-full h-[80vh]">
           <Image
             src={heroContent.imageUrl}
             alt={heroContent.imageAlt}
-            width={1920}
-            height={1080}
-            className="w-full h-auto"
+            fill
+            className="object-cover"
             priority
             data-ai-hint={heroContent.imageHint}
           />
