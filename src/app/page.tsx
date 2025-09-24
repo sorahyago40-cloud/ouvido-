@@ -11,26 +11,27 @@ export default async function Home() {
       <CountdownTimer />
       {/* Hero Section */}
       <section className="relative w-full">
-        <div className="aspect-w-16 aspect-h-9">
+        <div className="relative w-full h-auto">
           <Image
             src={heroContent.imageUrl}
             alt={heroContent.imageAlt}
-            layout="fill"
-            objectFit="cover"
+            width={1920}
+            height={1080}
+            className="w-full h-auto object-cover"
             priority
             data-ai-hint={heroContent.imageHint}
           />
-        </div>
-        <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/30 to-transparent flex items-end justify-center">
-          <div className="relative z-10 text-center text-white p-4 pb-8 max-w-4xl mx-auto">
-            <h1 className="text-4xl md:text-6xl font-bold uppercase tracking-tight text-white drop-shadow-lg">
-              <span className="text-accent">Liberte Seu Talento Musical:</span> Domine a Música Sem <span className="text-primary">Cifras!</span>
-            </h1>
-            <p 
-              className="mt-4 text-lg md:text-xl font-semibold text-gray-200 drop-shadow-md"
-            >
-              {heroContent.subtitle}
-            </p>
+          <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/30 to-transparent flex items-end justify-center">
+            <div className="relative z-10 text-center text-white p-4 pb-8 max-w-4xl mx-auto">
+              <h1 className="text-4xl md:text-6xl font-bold uppercase tracking-tight text-white drop-shadow-lg">
+                <span className="text-accent">Liberte Seu Talento Musical:</span> Domine a Música Sem <span className="text-primary">Cifras!</span>
+              </h1>
+              <p 
+                className="mt-4 text-lg md:text-xl font-semibold text-gray-200 drop-shadow-md"
+              >
+                {heroContent.subtitle}
+              </p>
+            </div>
           </div>
         </div>
       </section>
