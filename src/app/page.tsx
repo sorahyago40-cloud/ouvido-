@@ -40,7 +40,7 @@ export default async function Home() {
           <section id="method" className="scroll-mt-20">
             <div className="text-center mb-12">
               <h2 className="text-3xl md:text-4xl font-bold text-primary">
-                TEMPO RECORD
+                O QUE VOCÊ TERÁ ACESSO
               </h2>
             </div>
             
