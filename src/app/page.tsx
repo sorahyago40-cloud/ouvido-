@@ -175,7 +175,7 @@ export default async function Home() {
               </p>
             </div>
           </div>
-          <div className="pt-8 pb-16 md:pb-24 -mt-16">
+          <div className="pt-8 pb-16 md:pb-24">
             <section id="price" className="max-w-2xl mx-auto bg-card border rounded-2xl p-8 shadow-2xl">
               <div className="text-center">
                 <p className="mt-2 text-5xl md:text-6xl font-black text-accent">{price.promo}</p>
