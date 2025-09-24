@@ -24,9 +24,8 @@ export default async function Home() {
             <div className="relative z-10 text-center text-white p-4 pb-16 max-w-4xl mx-auto">
               <h1 
                 className="text-4xl md:text-6xl font-bold uppercase tracking-tight"
-                style={{ textShadow: '0 0 10px rgba(255, 255, 255, 0.3)' }}
               >
-                <span style={{ color: '#f8c257' }}>DOMINE QUALQUER MÚSICA </span>
+                <span style={{ color: '#f8c257', textShadow: '0 0 10px rgba(255, 255, 255, 0.3)' }}>DOMINE QUALQUER MÚSICA </span>
                 <span style={{ color: '#ffffff' }}>SEM PRECISAR DE CIFRA.</span>
               </h1>
               <p 
@@ -99,7 +98,7 @@ export default async function Home() {
                 <div key={index} className="bg-card border rounded-lg p-8 text-center flex flex-col items-center shadow-lg">
                   <h3 className="text-2xl font-bold text-primary">{cta.title}</h3>
                   <p className="mt-2 text-muted-foreground flex-grow">{cta.subtitle}</p>
-                  <Button asChild size="lg" variant="accent" className="font-bold w-full mt-8">
+                  <Button asChild size="lg" variant="accent" className="font-bold w-full mt-8 cta-glow">
                     <Link href="#price">GARANTIR O MEU AGORA!</Link>
                   </Button>
                 </div>
@@ -183,7 +182,7 @@ export default async function Home() {
               </ul>
               
               <Button asChild size="lg" className="font-bold text-lg mt-8 w-full bg-green-600 hover:bg-green-700 text-white cta-glow-green">
-                <Link href="#">GARANTA AGORA! - VAGAS LIMITADAS</Link>
+                <Link href="#">GARANTIR O MEU AGORA!</Link>
               </Button>
             </div>
           </section>
