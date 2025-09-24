@@ -91,7 +91,7 @@ export default async function Home() {
           <section>
             <div className="text-center mb-12">
               <h2 className="text-3xl md:text-4xl font-bold text-white">
-               O QUE VOCÊ VAI <span className="text-primary">APRENDER</span>
+               O QUE VOCÊ VAI <span className="text-accent">APRENDER</span>
               </h2>
             </div>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
@@ -181,6 +181,7 @@ export default async function Home() {
               <div className="text-center">
                 <p className="text-2xl font-bold">{price.subPrice}</p>
                 <p className="mt-1 text-8xl font-black text-accent">{price.mainPrice}</p>
+                <Separator className="my-4 bg-gray-300" />
                 <p className="mt-2 text-2xl font-bold">{price.installments}</p>
                 
                 <Separator className="my-4 bg-gray-300" />
@@ -199,7 +200,7 @@ export default async function Home() {
                 </ul>
                 
                 <Separator className="my-8 bg-gray-300" />
-                
+
                 <p className="mt-8 text-destructive text-sm font-bold flex items-center justify-center">
                   <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="lucide lucide-lock mr-2"><rect width="18" height="11" x="3" y="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
                   Compra 100% segura
