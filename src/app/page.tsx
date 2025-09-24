@@ -10,26 +10,28 @@ export default async function Home() {
     <>
       <CountdownTimer />
       {/* Hero Section */}
-      <section className="relative w-full flex items-end justify-center text-center text-white overflow-hidden bg-black h-[80vh] min-h-[600px]">
-        <div className="absolute inset-0">
-          <Image
-            src={heroContent.imageUrl}
-            alt={heroContent.imageAlt}
-            fill
-            className="object-cover"
-            priority
-            data-ai-hint={heroContent.imageHint}
-          />
-        </div>
-        <div className="relative z-10 p-4 container mx-auto pb-16 md:pb-24">
+      <section className="relative w-full overflow-hidden bg-black h-[60vh] min-h-[400px]">
+        <Image
+          src={heroContent.imageUrl}
+          alt={heroContent.imageAlt}
+          fill
+          className="object-cover"
+          priority
+          data-ai-hint={heroContent.imageHint}
+        />
+      </section>
+
+      {/* Hero Text Section */}
+      <section className="bg-secondary py-12 text-center">
+        <div className="container mx-auto">
           <div className="max-w-3xl mx-auto">
             <h1 
-              className="text-4xl md:text-6xl font-bold uppercase tracking-tight text-white drop-shadow-lg"
+              className="text-4xl md:text-6xl font-bold uppercase tracking-tight text-foreground"
             >
-              <span className="text-accent">Liberte Seu Talento Musical:</span> Domine a Música Sem <span className="text-blue-400">Cifras!</span>
+              <span className="text-accent">Liberte Seu Talento Musical:</span> Domine a Música Sem <span className="text-primary">Cifras!</span>
             </h1>
             <p 
-              className="mt-4 text-lg md:text-xl font-semibold text-white drop-shadow-md"
+              className="mt-4 text-lg md:text-xl font-semibold text-muted-foreground"
             >
               {heroContent.subtitle}
             </p>
@@ -40,7 +42,7 @@ export default async function Home() {
         </div>
       </section>
 
-      <div className="py-16 md:py-24 bg-secondary">
+      <div className="py-16 md:py-24 bg-background">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
           {/* Modules Section */}
           <section id="method" className="scroll-mt-20">
