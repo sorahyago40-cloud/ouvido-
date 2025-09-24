@@ -33,7 +33,10 @@ const CountdownTimer = () => {
   const formatNumber = (num: number) => num.toString().padStart(2, '0');
 
   return (
-    <div className="absolute top-0 left-0 right-0 z-20 bg-accent text-accent-foreground py-3 text-center">
+    <div 
+      className="absolute top-0 left-0 right-0 z-20 py-3 text-center" 
+      style={{ backgroundColor: '#2e435a', color: '#f8c257' }}
+    >
       <div className="container mx-auto">
         <p className="text-lg font-bold uppercase mb-1">A oferta termina em:</p>
         <div className="grid grid-cols-2 gap-2 max-w-xs mx-auto">
