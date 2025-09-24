@@ -8,9 +8,9 @@ import CountdownTimer from '@/components/countdown-timer';
 export default async function Home() {
   return (
     <>
+      <CountdownTimer />
       {/* Hero Section */}
       <section className="relative w-full h-[75vh] min-h-[500px] flex items-end justify-center">
-        <CountdownTimer />
         <Image
           src={heroContent.imageUrl}
           alt={heroContent.imageAlt}
