@@ -103,10 +103,15 @@ export const price = {
   promo: "POR APENAS R$ 19,90",
   installments: "OU 12X DE R$ 1,99",
   benefits: [
-    "Acesso vitalício ao conteúdo",
-    "Suporte exclusivo na comunidade",
-    "Aulas ao vivo toda semana",
-    "Garantia de 7 dias"
+    "PDF COMPLETO DO MÉTODO TOCAR DE OUVIDO",
+    "EXERCÍCIOS DE PERCEPÇÃO AUDITIVA PASSO A PASSO",
+    "TREINOS COM MÚSICAS REAIS (LULU SANTOS, DJAVAN, CARTOLA, ETC.)",
+    "GUIA PARA MONTAR SEUS PRÓPRIOS ARRANJOS E VERSÕES",
+    "EXPLICAÇÕES DE TEORIA MUSICAL DESCOMPLICADA",
+    "SEM MENSALIDADE - ACESSO VITALÍCIO",
+    "GARANTIA DE 7 DIAS",
+    "BÔNUS: GUIA RÁPIDO: COMO TIRAR MÚSICAS EM 10 MINUTOS",
+    "BÔNUS: DICIONÁRIO DE ACORDES"
   ]
 };
 

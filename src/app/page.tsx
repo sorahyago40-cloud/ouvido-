@@ -1,7 +1,7 @@
 import Image from 'next/image';
 import Link from 'next/link';
 import { Button } from '@/components/ui/button';
-import { CheckCircle } from 'lucide-react';
+import { CheckCircle, Gift } from 'lucide-react';
 import { heroContent, modules, ctaContent, bonuses, price, forWhom } from '@/lib/data';
 import CountdownTimer from '@/components/countdown-timer';
 
@@ -175,7 +175,11 @@ export default async function Home() {
               <ul className="mt-8 space-y-3 text-left max-w-md mx-auto">
                 {price.benefits.map((benefit, i) => (
                   <li key={i} className="flex items-center">
-                    <CheckCircle className="w-6 h-6 text-green-500 mr-3" />
+                    {benefit.startsWith('BÔNUS:') ? (
+                      <Gift className="w-6 h-6 text-primary mr-3 flex-shrink-0" />
+                    ) : (
+                      <CheckCircle className="w-6 h-6 text-green-500 mr-3 flex-shrink-0" />
+                    )}
                     <span className="text-lg">{benefit}</span>
                   </li>
                 ))}
@@ -184,6 +188,10 @@ export default async function Home() {
               <Button asChild size="lg" className="font-bold text-lg mt-8 w-full bg-green-600 hover:bg-green-700 text-white cta-glow-green">
                 <Link href="#">GARANTIR O MEU AGORA!</Link>
               </Button>
+              <p className="mt-4 text-muted-foreground text-sm flex items-center justify-center">
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="lucide lucide-lock mr-2"><rect width="18" height="11" x="3" y="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+                Compra 100% segura
+              </p>
             </div>
           </section>
         </div>
