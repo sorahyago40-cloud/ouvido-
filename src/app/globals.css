@@ -120,19 +120,18 @@ body {
     animation-duration: 0.5s;
     animation-fill-mode: forwards;
     animation-timing-function: ease-in-out;
+    animation-name: draw-line;
   }
 
   .animated-strikethrough::before {
     transform-origin: left;
-    transform: rotate(10deg) scaleX(0);
-    animation-name: draw-line;
+    transform: rotate(20deg) scaleX(0);
     animation-delay: 0.2s;
   }
 
   .animated-strikethrough::after {
     transform-origin: right;
-    transform: rotate(-10deg) scaleX(0);
-    animation-name: draw-line;
+    transform: rotate(-20deg) scaleX(0);
     animation-delay: 0.4s;
   }
 }
