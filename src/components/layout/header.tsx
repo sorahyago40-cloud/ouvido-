@@ -38,8 +38,8 @@ export default function Header() {
           </nav>
 
           <div className="hidden md:flex justify-center">
-             <Button asChild className="bg-primary hover:bg-primary/90 text-primary-foreground font-bold">
-                <Link href="#method">Quero Aprender Agora</Link>
+             <Button asChild variant="accent" className="font-bold">
+                <Link href="#method">Quero Liberdade Musical!</Link>
              </Button>
           </div>
 
@@ -77,8 +77,8 @@ export default function Header() {
                     ))}
                   </div>
                    <div className="mt-auto">
-                     <Button asChild className="w-full bg-primary hover:bg-primary/90 text-primary-foreground font-bold">
-                        <Link href="#method">Quero Aprender Agora</Link>
+                     <Button asChild variant="accent" className="w-full font-bold">
+                        <Link href="#method">Quero Liberdade Musical!</Link>
                     </Button>
                   </div>
                 </nav>
