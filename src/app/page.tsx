@@ -38,7 +38,7 @@ export default async function Home() {
         </div>
       </section>
 
-      <div className="bg-muted/40 py-16 md:py-24">
+      <div className="bg-muted py-16 md:py-24">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8 space-y-16 md:space-y-24">
             <section id="method" className="scroll-mt-20">
               <div className="text-center mb-12">
