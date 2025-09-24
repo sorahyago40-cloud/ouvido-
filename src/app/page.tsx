@@ -42,12 +42,12 @@ export default async function Home() {
         </div>
       </section>
 
-      <div className="py-16 md:py-24" style={{ backgroundColor: '#2e435a' }}>
+      <div className="py-16 md:py-24 bg-secondary">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
           {/* Modules Section */}
           <section id="method" className="scroll-mt-20">
             <div className="text-center mb-12">
-              <h2 className="text-3xl md:text-4xl font-bold text-white">
+              <h2 className="text-3xl md:text-4xl font-bold text-foreground">
                 O QUE VOCÊ VAI <span className="text-accent text-glow">APRENDER</span>
               </h2>
             </div>
@@ -182,9 +182,9 @@ export default async function Home() {
           <div className="pb-16 md:pb-24">
             <section id="price" className="max-w-2xl mx-auto bg-card border rounded-2xl p-8 shadow-2xl">
               <div className="text-center">
-                <p className="text-6xl font-bold">{price.subPrice}</p>
+                <p className="text-2xl font-bold">{price.subPrice}</p>
                 <p className="mt-1 text-8xl font-black text-accent">{price.mainPrice}</p>
-                <p className="mt-2 text-4xl font-bold">{price.installments}</p>
+                <p className="mt-2 text-2xl font-bold">{price.installments}</p>
                 <Separator className="my-4 bg-gray-300" />
                 
                 <ul className="mt-8 space-y-3 text-left max-w-md mx-auto">
