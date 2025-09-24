@@ -86,11 +86,11 @@ export default async function Home() {
       </div>
       
       {/* CTA Section */}
-      <div className="py-16 md:py-24 bg-muted">
+      <div className="py-16 md:py-24" style={{ backgroundColor: '#2e435a' }}>
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
           <section>
             <div className="text-center mb-12">
-              <h2 className="text-3xl md:text-4xl font-bold">
+              <h2 className="text-3xl md:text-4xl font-bold text-white">
                O QUE VOCÊ VAI <span className="text-primary">APRENDER</span>
               </h2>
             </div>
