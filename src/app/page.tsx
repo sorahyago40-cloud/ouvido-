@@ -24,18 +24,12 @@ export default async function Home() {
         <div className="relative z-10 p-4 container mx-auto flex flex-col items-center justify-end h-full">
           <div className="max-w-3xl mx-auto">
             <h1 
-              className="text-4xl md:text-6xl font-headline uppercase tracking-tight text-neutral-800"
-              style={{
-                textShadow: '2px 2px 0 #FFF, -2px -2px 0 #FFF, 2px -2px 0 #FFF, -2px 2px 0 #FFF'
-              }}
+              className="text-4xl md:text-6xl font-bold uppercase tracking-tight text-white drop-shadow-lg"
             >
               <span className="text-accent">Liberte Seu Talento Musical:</span> Domine a Música Sem <span className="text-blue-400">Cifras!</span>
             </h1>
             <p 
-              className="mt-4 text-lg md:text-xl font-semibold text-neutral-800"
-              style={{
-                textShadow: '1px 1px 0 #FFF, -1px -1px 0 #FFF, 1px -1px 0 #FFF, -1px 1px 0 #FFF'
-              }}
+              className="mt-4 text-lg md:text-xl font-semibold text-white drop-shadow-md"
             >
               {heroContent.subtitle}
             </p>
