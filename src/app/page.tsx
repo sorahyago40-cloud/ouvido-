@@ -24,9 +24,9 @@ export default async function Home() {
             <div className="relative z-10 text-center text-white p-4 pb-16 max-w-4xl mx-auto">
               <h1 
                 className="text-4xl md:text-6xl font-bold uppercase tracking-tight drop-shadow-md"
-                style={{ color: '#f8c257' }}
               >
-                DOMINE QUALQUER MÚSICA SEM PRECISAR DE CIFRA.
+                <span style={{ color: '#f8c257' }}>DOMINE QUALQUER MÚSICA </span>
+                <span>SEM PRECISAR DE CIFRA.</span>
               </h1>
               <p 
                 className="mt-4 text-lg md:text-2xl font-bold text-white drop-shadow-md"
