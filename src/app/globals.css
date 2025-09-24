@@ -80,6 +80,20 @@ body {
   .cta-glow {
     animation: glow 2s infinite;
   }
+  
+  @keyframes text-glow {
+    0%, 100% {
+      text-shadow: 0 0 8px hsl(var(--accent)), 0 0 16px hsl(var(--accent) / 0.5);
+    }
+    50% {
+      text-shadow: 0 0 4px hsl(var(--accent)), 0 0 8px hsl(var(--accent) / 0.5);
+    }
+  }
+
+  .text-glow {
+    animation: text-glow 2s infinite ease-in-out;
+  }
+
 
   @keyframes glow-green {
     0%, 100% {
