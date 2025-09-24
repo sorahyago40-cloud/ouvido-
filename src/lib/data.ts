@@ -102,7 +102,8 @@ export const price = {
   specialOfferTitle: "OFERTA ESPECIAL PARA GARANTIR HOJE!",
   launchPromo: "Promoção de lançamento pode encerrar a qualquer momento.",
   original: "DE R$ 147,00",
-  promo: "POR APENAS R$ 19,90",
+  mainPrice: "R$ 19,90",
+  subPrice: "POR APENAS",
   installments: "OU 12X DE R$ 1,99",
   benefits: [
     "PDF COMPLETO DO MÉTODO TOCAR DE OUVIDO",
