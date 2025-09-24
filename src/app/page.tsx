@@ -10,7 +10,7 @@ export default async function Home() {
     <>
       <CountdownTimer />
       {/* Hero Section */}
-      <section className="relative w-full flex items-center justify-center text-center text-white overflow-hidden bg-black py-32 md:py-48">
+      <section className="relative w-full flex items-center justify-center text-center text-white overflow-hidden bg-black py-48 md:py-64">
         <div className="absolute inset-0">
           <Image
             src={heroContent.imageUrl}
@@ -24,7 +24,7 @@ export default async function Home() {
         <div className="relative z-10 p-4 container mx-auto flex flex-col items-center justify-end h-full">
           <div className="max-w-3xl mx-auto">
             <h1 
-              className="text-4xl md:text-6xl font-black uppercase tracking-tight text-neutral-800"
+              className="text-4xl md:text-6xl font-headline uppercase tracking-tight text-neutral-800"
               style={{
                 textShadow: '2px 2px 0 #FFF, -2px -2px 0 #FFF, 2px -2px 0 #FFF, -2px 2px 0 #FFF'
               }}
