@@ -80,4 +80,17 @@ body {
   .cta-glow {
     animation: glow 2s infinite;
   }
+
+  @keyframes glow-green {
+    0%, 100% {
+      box-shadow: 0 0 20px 5px #16a34a;
+    }
+    50% {
+      box-shadow: 0 0 5px 2px #16a34a80;
+    }
+  }
+
+  .cta-glow-green {
+    animation: glow-green 2s infinite;
+  }
 }
