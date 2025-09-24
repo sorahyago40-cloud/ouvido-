@@ -180,7 +180,7 @@ export default async function Home() {
                     ) : (
                       <CheckCircle className="w-6 h-6 text-green-500 mr-3 flex-shrink-0" />
                     )}
-                    <span className="text-lg">{benefit}</span>
+                    <span className={`text-lg ${benefit.startsWith('BÔNUS:') ? 'text-primary font-semibold' : ''}`}>{benefit}</span>
                   </li>
                 ))}
               </ul>
