@@ -23,10 +23,10 @@ export default async function Home() {
           <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/30 to-transparent flex items-end justify-center">
             <div className="relative z-10 text-center text-white p-4 pb-16 max-w-4xl mx-auto">
               <h1 
-                className="text-4xl md:text-6xl font-bold uppercase tracking-tight"
+                className="text-4xl md:text-6xl font-bold uppercase tracking-tight drop-shadow-md"
                 style={{ color: '#f8c257' }}
               >
-                LIBERTE SEU TALENTO MUSICAL: DOMINE A MÚSICA SEM CIFRAS!
+                LIBERTE SEU TALENTO MUSICAL: DOMINE A MÚSICA <strong className="font-bold">SEM CIFRAS!</strong>
               </h1>
               <p 
                 className="mt-4 text-lg md:text-2xl font-bold text-white drop-shadow-md"
