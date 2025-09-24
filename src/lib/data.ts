@@ -9,7 +9,7 @@ const images = PlaceHolderImages.reduce((acc, img) => {
 
 export const heroContent = {
   title: "Liberte Seu Talento Musical: Domine a Música Sem Cifras!",
-  subtitle: "DESCUBRA O MÉTODO QUE MÚSICOS EXPERIENTES QUERIAM TER APRENDIDO EM SEU COMEÇO",
+  subtitle: "Descubra o método que músicos experientes queriam ter aprendido no começo.",
   imageUrl: "https://i.postimg.cc/B67dzC8y/violao-minha-imagem.jpg",
   imageAlt: "Ouvido com notas musicais",
   imageHint: "ear music"

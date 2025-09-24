@@ -27,7 +27,7 @@ export default async function Home() {
                 <span className="text-accent">Liberte Seu Talento Musical:</span> Domine a Música Sem <span className="text-primary">Cifras!</span>
               </h1>
               <p 
-                className="mt-4 text-lg md:text-xl font-semibold text-gray-200 drop-shadow-md"
+                className="mt-4 text-lg md:text-2xl font-bold text-white drop-shadow-md"
               >
                 {heroContent.subtitle}
               </p>
