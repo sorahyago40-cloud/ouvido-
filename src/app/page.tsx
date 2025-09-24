@@ -26,7 +26,7 @@ export default async function Home() {
                 className="text-4xl md:text-6xl font-bold uppercase tracking-tight drop-shadow-md"
                 style={{ color: '#f8c257' }}
               >
-                LIBERTE SEU TALENTO MUSICAL: DOMINE A MÚSICA <strong className="font-bold">SEM CIFRAS!</strong>
+                DOMINE QUALQUER MÚSICA SEM PRECISAR DE CIFRA.
               </h1>
               <p 
                 className="mt-4 text-lg md:text-2xl font-bold text-white drop-shadow-md"
