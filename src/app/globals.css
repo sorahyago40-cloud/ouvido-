@@ -66,3 +66,18 @@ body {
     @apply bg-background text-foreground;
   }
 }
+
+@layer utilities {
+  @keyframes glow {
+    0%, 100% {
+      box-shadow: 0 0 20px 5px hsl(var(--accent) / 0.7);
+    }
+    50% {
+      box-shadow: 0 0 5px 2px hsl(var(--accent) / 0.3);
+    }
+  }
+
+  .cta-glow {
+    animation: glow 2s infinite;
+  }
+}
