@@ -1,8 +1,8 @@
 import Image from 'next/image';
 import Link from 'next/link';
 import { Button } from '@/components/ui/button';
-import { CheckCircle, Gift } from 'lucide-react';
-import { heroContent, modules, ctaContent, bonuses, price, forWhom } from '@/lib/data';
+import { CheckCircle, Gift, Star } from 'lucide-react';
+import { heroContent, modules, ctaContent, bonuses, price, forWhom, benefits } from '@/lib/data';
 import CountdownTimer from '@/components/countdown-timer';
 import { Separator } from '@/components/ui/separator';
 
@@ -85,23 +85,24 @@ export default async function Home() {
         </div>
       </div>
       
-      {/* CTA Section */}
+      {/* Benefits Section */}
       <div className="py-16 md:py-24" style={{ backgroundColor: '#2e435a' }}>
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
           <section>
             <div className="text-center mb-12">
               <h2 className="text-3xl md:text-4xl font-bold text-white">
-               O QUE VOCÊ VAI <span className="text-accent text-glow">APRENDER</span>
+                Com esse <span className="text-accent text-glow">MATERIAL</span> você terá!
               </h2>
             </div>
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
-              {ctaContent.map((cta, index) => (
-                <div key={index} className="bg-card border rounded-lg p-8 text-center flex flex-col items-center shadow-lg">
-                  <h3 className="text-2xl font-bold text-primary">{cta.title}</h3>
-                  <p className="mt-2 text-muted-foreground flex-grow">{cta.subtitle}</p>
-                  <Button asChild size="lg" variant="accent" className="font-bold w-full mt-8 cta-glow">
-                    <Link href="#price">GARANTIR O MEU AGORA!</Link>
-                  </Button>
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-6xl mx-auto">
+              {benefits.map((benefit, index) => (
+                <div 
+                  key={index} 
+                  className={`rounded-xl p-8 text-center flex flex-col items-center shadow-lg text-white ${index % 2 === 0 ? 'bg-accent/90' : 'bg-primary/90'}`}
+                >
+                  <Star className="w-12 h-12 mb-4 text-white" fill="white" />
+                  <h3 className="text-lg font-bold uppercase flex-grow">{benefit.title}</h3>
+                  <p className="mt-2 text-sm opacity-90">{benefit.description}</p>
                 </div>
               ))}
             </div>
@@ -179,9 +180,9 @@ export default async function Home() {
           <div className="pb-16 md:pb-24">
             <section id="price" className="max-w-2xl mx-auto bg-card border rounded-2xl p-8 shadow-2xl">
               <div className="text-center">
-                <p className="text-2xl">{price.subPrice}</p>
+                <p className="text-5xl">{price.subPrice}</p>
                 <p className="mt-1 text-8xl font-black text-accent">{price.mainPrice}</p>
-                <p className="mt-2 text-2xl font-bold">{price.installments}</p>
+                 <p className="mt-2 text-4xl font-bold">{price.installments}</p>
                 
                 <Separator className="my-4 bg-gray-300" />
                 
@@ -199,8 +200,8 @@ export default async function Home() {
                 </ul>
                 
                 <Separator className="my-8 bg-gray-300" />
-                
-                <p className="mt-8 text-destructive text-sm font-bold flex items-center justify-center">
+
+                <p className="text-destructive text-sm font-bold flex items-center justify-center">
                   <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="lucide lucide-lock mr-2"><rect width="18" height="11" x="3" y="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
                   Compra 100% segura
                 </p>
