@@ -10,13 +10,13 @@ export default async function Home() {
     <>
       <CountdownTimer />
       {/* Hero Section */}
-      <section className="relative w-full flex items-center justify-center text-center text-white overflow-hidden bg-primary py-32 md:py-48">
+      <section className="relative w-full flex items-center justify-center text-center text-white overflow-hidden bg-black py-32 md:py-48">
         <div className="absolute inset-0">
           <Image
             src={heroContent.imageUrl}
             alt={heroContent.imageAlt}
             fill
-            className="object-cover opacity-20"
+            className="object-cover opacity-30"
             priority
             data-ai-hint={heroContent.imageHint}
           />
