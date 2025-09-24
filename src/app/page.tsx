@@ -22,7 +22,7 @@ export default async function Home() {
         <div className="relative z-10 p-4 container mx-auto flex flex-col items-center justify-end h-full">
           <div className="max-w-3xl mx-auto">
             <h1 className="text-4xl md:text-6xl font-black uppercase tracking-tight drop-shadow-lg">
-              {heroContent.title}
+              Liberte Seu Talento Musical: Domine a Música Sem <span className="text-blue-400">Cifras!</span>
             </h1>
             <p className="mt-4 text-lg md:text-xl font-semibold">
               {heroContent.subtitle}
