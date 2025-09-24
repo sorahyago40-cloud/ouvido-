@@ -24,7 +24,7 @@ export default async function Home() {
             <div className="relative z-10 text-center text-white p-4 pb-16 max-w-4xl mx-auto">
               <h1 
                 className="text-4xl md:text-6xl font-bold uppercase tracking-tight text-white"
-                style={{ filter: 'drop-shadow(0 0 8px hsl(var(--primary)))' }}
+                style={{ filter: 'drop-shadow(0 0 5px rgba(255,255,255,0.7))' }}
               >
                 <span className="text-accent">Liberte Seu Talento Musical:</span> Domine a Música <span className="text-primary">Sem Cifras!</span>
               </h1>
