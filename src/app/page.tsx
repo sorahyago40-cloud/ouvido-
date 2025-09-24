@@ -11,7 +11,7 @@ export default async function Home() {
       <CountdownTimer />
       {/* Hero Section */}
       <section className="relative w-full">
-        <div className="relative w-full h-[80vh]">
+        <div className="relative w-full h-[90vh]">
           <Image
             src={heroContent.imageUrl}
             alt={heroContent.imageAlt}
