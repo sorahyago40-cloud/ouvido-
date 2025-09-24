@@ -183,6 +183,8 @@ export default async function Home() {
                 <p className="mt-1 text-8xl font-black text-accent">{price.mainPrice}</p>
                 <p className="mt-2 text-2xl font-bold">{price.installments}</p>
                 
+                <Separator className="my-4 bg-gray-300" />
+                
                 <ul className="mt-8 space-y-3 text-left max-w-md mx-auto">
                   {price.benefits.map((benefit, i) => (
                     <li key={i} className="flex items-center">
