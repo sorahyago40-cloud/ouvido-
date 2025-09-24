@@ -1,126 +1,160 @@
 import Image from 'next/image';
 import Link from 'next/link';
 import { Button } from '@/components/ui/button';
-import { Star } from 'lucide-react';
-import { heroImage, modules, testimonials, benefits } from '@/lib/data';
+import { CheckCircle, Download, Star } from 'lucide-react';
+import { heroContent, modules, ctaContent, bonuses, price } from '@/lib/data';
 
 export default async function Home() {
   return (
     <>
-      <section className="relative w-full flex items-end justify-center text-center text-white overflow-hidden" style={{ height: '100vh' }}>
+      {/* Hero Section */}
+      <section className="relative w-full flex items-center justify-center text-center text-white overflow-hidden bg-primary py-20 md:py-32">
         <div className="absolute inset-0">
           <Image
-            src={heroImage.imageUrl}
-            alt={heroImage.description}
+            src={heroContent.imageUrl}
+            alt={heroContent.imageAlt}
             fill
-            className="object-cover"
+            className="object-cover opacity-20"
             priority
-            data-ai-hint={heroImage.imageHint}
+            data-ai-hint={heroContent.imageHint}
           />
-          <div className="absolute inset-0 bg-blue-950/50" />
         </div>
-        <div className="relative z-10 p-4 mb-16 md:mb-20">
-          <div className="space-y-6">
-            <h1 className="text-4xl md:text-6xl font-black uppercase tracking-tighter drop-shadow-lg">
-              Liberte Seu Talento Musical: <span className="text-accent">Domine</span> a Música Sem Cifras!
+        <div className="relative z-10 p-4 container mx-auto">
+          <div className="max-w-3xl mx-auto">
+            <h1 className="text-4xl md:text-6xl font-black uppercase tracking-tight drop-shadow-lg">
+              {heroContent.title}
             </h1>
-            <p className="mt-6 text-lg md:text-xl max-w-3xl mx-auto">
-              Sinta a música, crie sua própria versão! O método definitivo para músicos que querem ir além.
+            <p className="mt-4 text-lg md:text-xl font-semibold">
+              {heroContent.subtitle}
             </p>
-            <div className="mt-10 flex flex-col sm:flex-row gap-4 justify-center">
-              <Button asChild size="lg" variant="accent" className="font-bold text-lg">
-                <Link href="#method">
-                  Sim! Quero Liberdade Musical!
-                </Link>
-              </Button>
-            </div>
           </div>
         </div>
       </section>
 
-      <div className="bg-secondary py-16 md:py-24">
-        <div className="container mx-auto px-4 sm:px-6 lg:px-8 space-y-16 md:space-y-24">
-            <section id="method" className="scroll-mt-20">
-              <div className="text-center mb-12">
-                <h2 className="text-3xl md:text-4xl font-bold">
-                  <span className="text-primary">Tenha Acesso</span> a um Método Completo
-                </h2>
-                <p className="mt-4 text-lg text-muted-foreground max-w-3xl mx-auto">
-                  Um passo a passo organizado para você destravar sua percepção musical e tocar qualquer música de ouvido.
-                </p>
-              </div>
-              
-              <div className="max-w-4xl mx-auto space-y-8">
-                {modules.map((module, index) => (
-                  <div key={index} className="flex flex-col md:flex-row items-center bg-card p-6 rounded-lg border shadow-md hover:shadow-lg transition-shadow duration-300 gap-6 md:gap-8">
-                    <div className="md:w-1/3 w-full">
-                      <div className="aspect-w-16 aspect-h-9 rounded-lg overflow-hidden">
-                         <Image 
-                          src={module.imageUrl} 
-                          alt={module.subtitle} 
-                          width={400}
-                          height={225}
-                          className="object-cover" 
-                          data-ai-hint={module.imageHint}
-                         />
-                      </div>
-                    </div>
-                    <div className="md:w-2/3">
-                      <h3 className="text-2xl font-bold text-primary">{module.title}: <span className="text-foreground">{module.subtitle}</span></h3>
-                      <p className="mt-3 text-muted-foreground">{module.description}</p>
-                    </div>
-                  </div>
-                ))}
-              </div>
-            </section>
-        </div>
-      </div>
-
-      <div className="py-16 md:py-24 bg-background">
-        <div className="container mx-auto px-4 sm:px-6 lg:px-8 space-y-16 md:space-y-24">
-          <section>
+      <div className="py-16 md:py-24 bg-secondary">
+        <div className="container mx-auto px-4 sm:px-6 lg:px-8">
+          {/* Modules Section */}
+          <section id="method" className="scroll-mt-20">
             <div className="text-center mb-12">
-              <h2 className="text-3xl md:text-4xl font-bold">
-                Com esse <span className="text-accent">MATERIAL</span> você terá!
+              <h2 className="text-3xl md:text-4xl font-bold text-primary">
+                TEMPO RECORD
               </h2>
             </div>
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 max-w-6xl mx-auto">
-              {benefits.map((benefit, index) => (
-                <div key={index} className={`rounded-xl p-8 text-center flex flex-col items-center justify-center shadow-lg
-                  ${index % 2 === 0 ? 'bg-primary text-primary-foreground' : 'bg-card text-foreground'}`}>
-                  <div className="mb-4">
-                    <Star className="w-10 h-10 text-yellow-400" fill="currentColor" />
+            
+            <div className="max-w-5xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-8">
+              {modules.map((module, index) => (
+                <div key={index} className="bg-card p-6 rounded-lg border shadow-md hover:shadow-lg transition-shadow duration-300">
+                  <div className="flex flex-col items-center text-center md:text-left md:items-start gap-4">
+                    <div className="w-16 h-16 rounded-lg bg-primary/10 flex items-center justify-center">
+                       <Image 
+                        src={module.iconUrl} 
+                        alt={`Ícone ${module.title}`}
+                        width={40}
+                        height={40}
+                        className="object-contain"
+                       />
+                    </div>
+                    <div>
+                      <h3 className="text-xl font-bold text-primary">{module.title}</h3>
+                      <p className="mt-2 text-muted-foreground">{module.description}</p>
+                      <ul className="mt-4 space-y-2 text-left">
+                        {module.bulletPoints.map((point, i) => (
+                          <li key={i} className="flex items-start">
+                            <CheckCircle className="w-5 h-5 text-green-500 mr-2 mt-1 flex-shrink-0" />
+                            <span>{point}</span>
+                          </li>
+                        ))}
+                      </ul>
+                    </div>
                   </div>
-                  <h3 className="text-xl font-bold uppercase">{benefit.title}</h3>
-                  <p className={`mt-2 text-lg font-semibold ${index % 2 === 0 ? 'text-primary-foreground/80' : 'text-muted-foreground'}`}>{benefit.description}</p>
                 </div>
               ))}
             </div>
           </section>
-
-          <section id="testimonials" className="scroll-mt-20">
-            <h2 className="text-3xl md:text-4xl font-bold text-center mb-12">
-              O que os alunos estão <span className="text-primary">dizendo</span>
-            </h2>
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-              {testimonials.map((testimonial, index) => (
-                <div key={index} className="bg-card p-6 rounded-lg border flex flex-col">
-                  <div className="flex mb-4">
-                      {[...Array(5)].map((_, i) => (
-                        <Star key={i} className={`w-5 h-5 ${i < testimonial.rating ? 'text-primary fill-primary' : 'text-muted-foreground'}`} />
-                      ))}
+        </div>
+      </div>
+      
+      {/* CTA Section */}
+      <div className="py-16 md:py-24 bg-background">
+        <div className="container mx-auto px-4 sm:px-6 lg:px-8">
+          <section>
+            <div className="text-center mb-12">
+              <h2 className="text-3xl md:text-4xl font-bold">
+               O QUE VOCÊ VAI <span className="text-primary">APRENDER</span>
+              </h2>
+            </div>
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+              {ctaContent.map((cta, index) => (
+                <div key={index} className="bg-card border rounded-lg p-8 text-center flex flex-col items-center shadow-lg">
+                  <h3 className="text-2xl font-bold text-primary">{cta.title}</h3>
+                  <p className="mt-2 text-muted-foreground flex-grow">{cta.subtitle}</p>
+                  <div className="my-6">
+                    <Download className="w-12 h-12 text-accent" />
                   </div>
-                  <p className="text-muted-foreground flex-grow">"{testimonial.comment}"</p>
-                  <div className="flex items-center mt-6">
-                    <div className="w-12 h-12 rounded-full overflow-hidden mr-4">
-                      <Image src={testimonial.avatarUrl} alt={testimonial.name} width={48} height={48} className="object-cover" />
-                    </div>
-                    <div>
-                      <p className="font-bold">{testimonial.name}</p>
-                    </div>
+                  <Button asChild size="lg" variant="accent" className="font-bold w-full">
+                    <Link href="#price">ACESSAR AGORA!</Link>
+                  </Button>
+                </div>
+              ))}
+            </div>
+          </section>
+        </div>
+      </div>
+
+      {/* Bonus Section */}
+      <div className="py-16 md:py-24 bg-secondary">
+        <div className="container mx-auto px-4 sm:px-6 lg:px-8">
+          <section>
+            <div className="text-center mb-12">
+              <h2 className="text-3xl md:text-4xl font-bold">
+               BÔNUS <span className="text-accent">ESPECIAIS</span> PARA GARANTIR HOJE!
+              </h2>
+            </div>
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+              {bonuses.map((bonus, index) => (
+                <div key={index} className="bg-card border rounded-lg p-6 flex flex-col md:flex-row items-center gap-6 shadow-lg">
+                  <Image 
+                    src={bonus.imageUrl}
+                    alt={bonus.title}
+                    width={150}
+                    height={150}
+                    className="rounded-md object-cover"
+                    data-ai-hint={bonus.imageHint}
+                  />
+                  <div className="text-center md:text-left">
+                    <h3 className="text-xl font-bold">{bonus.title}</h3>
+                    <p className="mt-2 text-muted-foreground">{bonus.description}</p>
+                    <p className="mt-4 text-3xl font-black text-green-500">GRÁTIS</p>
                   </div>
                 </div>
               ))}
+            </div>
+          </section>
+        </div>
+      </div>
+      
+      {/* Price Section */}
+      <div className="py-16 md:py-24 bg-background">
+        <div className="container mx-auto px-4 sm:px-6 lg:px-8">
+          <section id="price" className="max-w-2xl mx-auto bg-card border rounded-2xl p-8 shadow-2xl">
+            <div className="text-center">
+              <h2 className="text-3xl font-bold text-primary">OFERTA ESPECIAL PARA GARANTIR HOJE!</h2>
+              <p className="mt-4 text-2xl text-muted-foreground line-through">{price.original}</p>
+              <p className="mt-2 text-5xl md:text-6xl font-black text-accent">{price.promo}</p>
+              <p className="mt-2 text-lg font-semibold">{price.installments}</p>
+              
+              <ul className="mt-8 space-y-3 text-left max-w-md mx-auto">
+                {price.benefits.map((benefit, i) => (
+                  <li key={i} className="flex items-center">
+                    <CheckCircle className="w-6 h-6 text-green-500 mr-3" />
+                    <span className="text-lg">{benefit}</span>
+                  </li>
+                ))}
+              </ul>
+              
+              <Button asChild size="lg" className="font-bold text-lg mt-8 w-full bg-green-600 hover:bg-green-700 text-white">
+                <Link href="#">GARANTA AGORA! - VAGAS LIMITADAS</Link>
+              </Button>
             </div>
           </section>
         </div>

@@ -7,6 +7,102 @@ const images = PlaceHolderImages.reduce((acc, img) => {
 }, {} as Record<string, ImagePlaceholder>);
 
 
+export const heroContent = {
+  title: "TOQUE QUALQUER MÚSICA SEM PRECISAR DE CIFRA",
+  subtitle: "Com a técnica que o seu ouvido já sabe",
+  imageUrl: "https://images.unsplash.com/photo-1599951664364-e298579c5364?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxlYXIlMjBtdXNpY3xlbnwwfHx8fDE3NTg3NDg3MDF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+  imageAlt: "Ouvido com notas musicais",
+  imageHint: "ear music"
+};
+
+export type Module = {
+  title: string;
+  description: string;
+  iconUrl: string;
+  bulletPoints: string[];
+};
+
+export const modules: Module[] = [
+  {
+    title: 'MÓDULO 1: O PODER DA MUSICALIDADE',
+    description: 'Desvende o potencial do seu ouvido musical.',
+    iconUrl: 'https://i.postimg.cc/kXqNfVf3/music-note.png',
+    bulletPoints: [
+      'Aprenda a reproduzir as músicas que você mais gosta.',
+      'Desenvolva a percepção musical para tocar com mais confiança.',
+      'Técnicas práticas para acelerar seu aprendizado.'
+    ]
+  },
+  {
+    title: 'MÓDULO 2: TREINAMENTO HARMÔNICO',
+    description: 'Domine os acordes e as progressões.',
+    iconUrl: 'https://i.postimg.cc/L5YwLg0H/guitar.png',
+    bulletPoints: [
+      'Identifique acordes de ouvido em qualquer música.',
+      'Entenda como as harmonias funcionam na prática.',
+      'Crie seus próprios arranjos e improvisos.'
+    ]
+  },
+  {
+    title: 'MÓDULO 3: MELODIA E RITMO',
+    description: 'Sinta a pulsação e cante as melodias.',
+    iconUrl: 'https://i.postimg.cc/C12VjWc8/drums.png',
+    bulletPoints: [
+      'Tire solos e melodias sem precisar de partitura.',
+      'Desenvolva seu senso rítmico para tocar no tempo certo.',
+      'Aplique o conhecimento em qualquer instrumento.'
+    ]
+  },
+  {
+    title: 'MÓDULO 4: APLICAÇÃO PRÁTICA',
+    description: 'Leve seu conhecimento para o mundo real.',
+    iconUrl: 'https://i.postimg.cc/44pPB3yW/stage.png',
+    bulletPoints: [
+      'Participe de jam sessions com mais segurança.',
+      'Toque suas músicas favoritas em rodas de amigos.',
+      'Prepare-se para apresentações ao vivo.'
+    ]
+  }
+];
+
+export const ctaContent = [
+  {
+    title: "O SEGREDO DO OUVIDO MUSICAL",
+    subtitle: "Aprenda de uma vez por todas a técnica que grandes músicos usam para tocar qualquer música de ouvido.",
+  },
+  {
+    title: "AULAS AO VIVO",
+    subtitle: "Participe de aulas ao vivo para tirar dúvidas e aprofundar seu conhecimento com o acompanhamento do professor.",
+  }
+];
+
+export const bonuses = [
+  {
+    title: "Bônus 1: Comunidade Exclusiva",
+    description: "Acesso a um grupo fechado para trocar experiências com outros músicos.",
+    imageUrl: images['module-8'].imageUrl,
+    imageHint: "music community"
+  },
+  {
+    title: "Bônus 2: Material de Apoio",
+    description: "PDFs e áudios para você praticar onde e quando quiser.",
+    imageUrl: images['module-6'].imageUrl,
+    imageHint: "ebook pdf"
+  }
+]
+
+export const price = {
+  original: "DE R$ 197,00",
+  promo: "POR APENAS R$ 19,90",
+  installments: "OU 12X DE R$ 1,99",
+  benefits: [
+    "Acesso vitalício ao conteúdo",
+    "Suporte exclusivo na comunidade",
+    "Aulas ao vivo toda semana",
+    "Garantia de 7 dias"
+  ]
+};
+
 export type Testimonial = {
   name: string;
   avatarUrl: string;
@@ -32,75 +128,6 @@ export const testimonials: Testimonial[] = [
     avatarUrl: images['avatar-3'].imageUrl,
     comment: 'Sempre foi um sonho meu tocar as músicas que eu gosto sem precisar de cifras. Esse curso tornou isso realidade. Recomendo para todo mundo que ama música.',
     rating: 5,
-  }
-];
-
-export const heroImage = images['hero-banner'];
-
-export type Module = {
-  title: string;
-  subtitle: string;
-  description: string;
-  imageUrl: string;
-  imageHint: string;
-};
-
-export const modules: Module[] = [
-  {
-    title: 'Módulo 1',
-    subtitle: 'Piloto Automático para Identificar o Som Ideal',
-    description: 'Use o Cérebro para Criar uma Memória Auditiva e Treinar o Ouvido Absoluto. Aprenda a identificar os acordes, os blocos de construção das músicas. Ao dominá-los, você será capaz de tocar praticamente qualquer música popular sem depender de cifras.',
-    imageUrl: images['module-1'].imageUrl,
-    imageHint: 'brain music'
-  },
-  {
-    title: 'Módulo 2',
-    subtitle: 'Exercícios para Qualquer Instrumento',
-    description: 'Exercícios para Treinar o Ouvido que Funcionam em Qualquer Instrumento. Os exercícios são projetados para melhorar a sua percepção auditiva, não apenas no violão, mas em qualquer instrumento.',
-    imageUrl: images['module-2'].imageUrl,
-    imageHint: 'instrument exercise'
-  },
-  {
-    title: 'Módulo 3',
-    subtitle: 'Percepção Auditiva na Prática',
-    description: 'Guia do Começo ao Fim: Como Aplicar o Treinamento. Você vai aprender o passo a passo de como aplicar as técnicas de treinamento auditivo em músicas reais, para acelerar sua aprendizagem.',
-    imageUrl: images['module-3'].imageUrl,
-    imageHint: 'listening practice'
-  },
-  {
-    title: 'Módulo 4',
-    subtitle: 'Treino com Músicas Reais',
-    description: 'O treinamento com músicas que você gosta acelera o aprendizado, pois você já conhece a melodia e o ritmo, tornando mais fácil identificar os padrões de acordes e a estrutura musical.',
-    imageUrl: images['module-4'].imageUrl,
-    imageHint: 'real music'
-  },
-  {
-    title: 'Módulo 5',
-    subtitle: 'Rotinas de Treino e Foco',
-    description: 'Para maximizar seu tempo, criamos rotinas de treinamento de 5 a 30 minutos por dia, para que você possa progredir mesmo com uma agenda lotada.',
-    imageUrl: images['module-5'].imageUrl,
-    imageHint: 'training routine'
-  },
-  {
-    title: 'Módulo 6',
-    subtitle: 'Teoria Musical Descomplicada',
-    description: 'Sem termos técnicos chatos. Você aprenderá apenas o essencial da teoria musical para conseguir tirar suas músicas de ouvido, de forma prática e direta.',
-    imageUrl: images['module-6'].imageUrl,
-    imageHint: 'music theory'
-  },
-  {
-    title: 'Módulo 7',
-    subtitle: 'Tirar Solos e Arpejos, Mesmo em Músicas Difíceis',
-    description: 'Aprenda as técnicas para identificar as notas de solos e arpejos, permitindo que você os reproduza com precisão, mesmo em músicas complexas.',
-    imageUrl: images['module-7'].imageUrl,
-    imageHint: 'guitar solo'
-  },
-  {
-    title: 'Módulo 8',
-    subtitle: 'Ambiente Musical',
-    description: 'Você terá acesso a uma comunidade de músicos para tirar dúvidas, compartilhar experiências e evoluir junto com outros alunos.',
-    imageUrl: images['module-8'].imageUrl,
-    imageHint: 'music community'
   }
 ];
 
