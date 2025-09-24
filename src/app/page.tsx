@@ -20,7 +20,7 @@ export default async function Home() {
           data-ai-hint={heroContent.imageHint}
         />
         <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/30 to-transparent" />
-        <div className="relative z-10 text-center text-white p-4 max-w-4xl mx-auto">
+        <div className="relative z-10 text-center text-white p-4 pb-8 max-w-4xl mx-auto">
            <h1 className="text-4xl md:text-6xl font-bold uppercase tracking-tight text-white drop-shadow-lg">
               <span className="text-accent">Liberte Seu Talento Musical:</span> Domine a Música Sem <span className="text-primary">Cifras!</span>
             </h1>
@@ -29,9 +29,6 @@ export default async function Home() {
             >
               {heroContent.subtitle}
             </p>
-            <Button asChild size="lg" variant="accent" className="font-bold w-full max-w-md mt-8">
-                <Link href="#price">Sim! Quero Liberdade Musical!</Link>
-            </Button>
         </div>
       </section>
 
