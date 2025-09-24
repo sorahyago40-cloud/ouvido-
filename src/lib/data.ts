@@ -8,9 +8,9 @@ const images = PlaceHolderImages.reduce((acc, img) => {
 
 
 export const heroContent = {
-  title: "TOQUE QUALQUER MÚSICA SEM PRECISAR DE CIFRA",
+  title: "Liberte Seu Talento Musical: Domine a Música Sem Cifras!",
   subtitle: "Com a técnica que o seu ouvido já sabe",
-  imageUrl: "https://images.unsplash.com/photo-1599951664364-e298579c5364?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxlYXIlMjBtdXNpY3xlbnwwfHx8fDE3NTg3NDg3MDF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+  imageUrl: "https://i.postimg.cc/rz6KCMgh/violao-cima-site.png",
   imageAlt: "Ouvido com notas musicais",
   imageHint: "ear music"
 };
@@ -74,6 +74,13 @@ export const ctaContent = [
     title: "AULAS AO VIVO",
     subtitle: "Participe de aulas ao vivo para tirar dúvidas e aprofundar seu conhecimento com o acompanhamento do professor.",
   }
+];
+
+export const forWhom = [
+  "PARA QUEM JÁ TOCA, MAS QUER SE LIBERTAR DAS CIFRAS.",
+  "PARA QUEM É INICIANTE E QUER APRENDER DO JEITO CERTO DESDE O COMEÇO.",
+  "PARA PROFESSORES QUE QUEREM ENSINAR MAIS DO QUE O BÁSICO.",
+  "PARA QUEM TOCA NA IGREJA E PRECISA SE VIRAR NA HORA."
 ];
 
 export const bonuses = [

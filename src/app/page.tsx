@@ -1,14 +1,14 @@
 import Image from 'next/image';
 import Link from 'next/link';
 import { Button } from '@/components/ui/button';
-import { CheckCircle, Star } from 'lucide-react';
-import { heroContent, modules, ctaContent, bonuses, price } from '@/lib/data';
+import { CheckCircle, Download, Star } from 'lucide-react';
+import { heroContent, modules, ctaContent, bonuses, price, forWhom } from '@/lib/data';
 
 export default async function Home() {
   return (
     <>
       {/* Hero Section */}
-      <section className="relative w-full flex items-center justify-center text-center text-white overflow-hidden bg-primary py-20 md:py-32">
+      <section className="relative w-full flex items-center justify-center text-center text-white overflow-hidden bg-primary py-32 md:py-48">
         <div className="absolute inset-0">
           <Image
             src={heroContent.imageUrl}
@@ -19,7 +19,7 @@ export default async function Home() {
             data-ai-hint={heroContent.imageHint}
           />
         </div>
-        <div className="relative z-10 p-4 container mx-auto">
+        <div className="relative z-10 p-4 container mx-auto flex flex-col items-center justify-end h-full">
           <div className="max-w-3xl mx-auto">
             <h1 className="text-4xl md:text-6xl font-black uppercase tracking-tight drop-shadow-lg">
               {heroContent.title}
@@ -27,6 +27,9 @@ export default async function Home() {
             <p className="mt-4 text-lg md:text-xl font-semibold">
               {heroContent.subtitle}
             </p>
+            <Button asChild size="lg" variant="accent" className="font-bold w-full max-w-md mt-8">
+                <Link href="#price">Sim! Quero Liberdade Musical!</Link>
+            </Button>
           </div>
         </div>
       </section>
@@ -98,8 +101,28 @@ export default async function Home() {
         </div>
       </div>
 
-      {/* Bonus Section */}
+       {/* For Whom Section */}
       <div className="py-16 md:py-24 bg-secondary">
+        <div className="container mx-auto px-4 sm:px-6 lg:px-8">
+          <section>
+            <div className="text-center mb-12">
+              <h2 className="text-3xl md:text-4xl font-bold">
+                ESSE MATERIAL É PARA <span className="text-primary">VOCÊ</span>:
+              </h2>
+            </div>
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+              {forWhom.map((text, index) => (
+                <div key={index} className="bg-accent text-accent-foreground rounded-lg p-8 text-center flex flex-col items-center justify-center shadow-lg min-h-[180px]">
+                  <p className="text-2xl font-bold uppercase">{text}</p>
+                </div>
+              ))}
+            </div>
+          </section>
+        </div>
+      </div>
+
+      {/* Bonus Section */}
+      <div className="py-16 md:py-24 bg-background">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
           <section>
             <div className="text-center mb-12">
@@ -131,7 +154,7 @@ export default async function Home() {
       </div>
       
       {/* Price Section */}
-      <div className="py-16 md:py-24 bg-background">
+      <div className="py-16 md:py-24 bg-secondary">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
           <section id="price" className="max-w-2xl mx-auto bg-card border rounded-2xl p-8 shadow-2xl">
             <div className="text-center">
