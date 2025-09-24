@@ -91,10 +91,10 @@ export const bonuses = [
     imageHint: "music community"
   },
   {
-    title: "Bônus 2: Material de Apoio",
-    description: "PDFs e áudios para você praticar onde e quando quiser.",
-    imageUrl: images['module-6'].imageUrl,
-    imageHint: "ebook pdf"
+    title: "Bônus 2: Dicionário de Acordes",
+    description: "Um guia completo com os acordes essenciais para você consultar sempre que precisar.",
+    imageUrl: "https://i.postimg.cc/2j1L3zYC/acordes.png",
+    imageHint: "chord dictionary"
   }
 ]
 
