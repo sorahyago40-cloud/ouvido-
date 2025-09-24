@@ -163,45 +163,49 @@ export default async function Home() {
       </div>
       
       {/* Price Section */}
-      <div className="py-16 md:py-24 bg-secondary">
+      <div className="py-16 md:py-24" style={{ backgroundColor: '#2e435a' }}>
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="max-w-2xl mx-auto text-center mb-8">
-            <h2 className="text-3xl font-bold text-primary">{price.specialOfferTitle}</h2>
-            <p className="mt-2 text-yellow-500 font-semibold">{price.launchPromo}</p>
+          <div className="max-w-2xl mx-auto text-center">
+            <h2 className="text-3xl font-bold text-white">{price.specialOfferTitle}</h2>
+            <p className="mt-2" style={{ color: '#f8c257', fontWeight: '600' }}>{price.launchPromo}</p>
 
             <div className="my-6">
-              <p className="text-4xl font-bold text-muted-foreground">
+              <p className="text-4xl font-bold text-gray-400">
                 <span className="animated-strikethrough">{price.original}</span>
               </p>
             </div>
           </div>
-          <section id="price" className="max-w-2xl mx-auto bg-card border rounded-2xl p-8 shadow-2xl">
-            <div className="text-center">
-              <p className="mt-2 text-5xl md:text-6xl font-black text-accent">{price.promo}</p>
-              <p className="mt-2 text-lg font-semibold">{price.installments}</p>
-              
-              <ul className="mt-8 space-y-3 text-left max-w-md mx-auto">
-                {price.benefits.map((benefit, i) => (
-                  <li key={i} className="flex items-center">
-                    {benefit.startsWith('BÔNUS:') ? (
-                      <Gift className="w-6 h-6 text-primary mr-3 flex-shrink-0" />
-                    ) : (
-                      <CheckCircle className="w-6 h-6 text-green-500 mr-3 flex-shrink-0" />
-                    )}
-                    <span className={`text-lg ${benefit.startsWith('BÔNUS:') ? 'text-primary font-semibold' : 'font-semibold'}`}>{benefit}</span>
-                  </li>
-                ))}
-              </ul>
-              
-              <Button asChild size="lg" className="font-bold text-lg mt-8 w-full bg-green-600 hover:bg-green-700 text-white cta-glow-green">
-                <Link href="#">GARANTIR O MEU AGORA!</Link>
-              </Button>
-              <p className="mt-4 text-muted-foreground text-sm flex items-center justify-center">
-                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="lucide lucide-lock mr-2"><rect width="18" height="11" x="3" y="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
-                Compra 100% segura
-              </p>
-            </div>
-          </section>
+        </div>
+      </div>
+      <div className="pt-8 pb-16 md:pb-24 bg-secondary">
+        <div className="container mx-auto px-4 sm:px-6 lg:px-8 -mt-24">
+            <section id="price" className="max-w-2xl mx-auto bg-card border rounded-2xl p-8 shadow-2xl">
+              <div className="text-center">
+                <p className="mt-2 text-5xl md:text-6xl font-black text-accent">{price.promo}</p>
+                <p className="mt-2 text-lg font-semibold">{price.installments}</p>
+                
+                <ul className="mt-8 space-y-3 text-left max-w-md mx-auto">
+                  {price.benefits.map((benefit, i) => (
+                    <li key={i} className="flex items-center">
+                      {benefit.startsWith('BÔNUS:') ? (
+                        <Gift className="w-6 h-6 text-primary mr-3 flex-shrink-0" />
+                      ) : (
+                        <CheckCircle className="w-6 h-6 text-green-500 mr-3 flex-shrink-0" />
+                      )}
+                      <span className={`text-lg ${benefit.startsWith('BÔNUS:') ? 'text-primary font-semibold' : 'font-semibold'}`}>{benefit}</span>
+                    </li>
+                  ))}
+                </ul>
+                
+                <Button asChild size="lg" className="font-bold text-lg mt-8 w-full bg-green-600 hover:bg-green-700 text-white cta-glow-green">
+                  <Link href="#">GARANTIR O MEU AGORA!</Link>
+                </Button>
+                <p className="mt-4 text-muted-foreground text-sm flex items-center justify-center">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="lucide lucide-lock mr-2"><rect width="18" height="11" x="3" y="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+                  Compra 100% segura
+                </p>
+              </div>
+            </section>
         </div>
       </div>
     </>
