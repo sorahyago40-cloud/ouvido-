@@ -1,7 +1,7 @@
 import Image from 'next/image';
 import Link from 'next/link';
 import { Button } from '@/components/ui/button';
-import { CheckCircle, Download, Star } from 'lucide-react';
+import { CheckCircle, Star } from 'lucide-react';
 import { heroContent, modules, ctaContent, bonuses, price } from '@/lib/data';
 
 export default async function Home() {
