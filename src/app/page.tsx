@@ -4,6 +4,7 @@ import { Button } from '@/components/ui/button';
 import { CheckCircle, Gift } from 'lucide-react';
 import { heroContent, modules, ctaContent, bonuses, price, forWhom } from '@/lib/data';
 import CountdownTimer from '@/components/countdown-timer';
+import { Separator } from '@/components/ui/separator';
 
 export default async function Home() {
   return (
@@ -194,11 +195,13 @@ export default async function Home() {
                     </li>
                   ))}
                 </ul>
-
-                <p className="mt-8 mb-4 text-destructive text-sm font-bold flex items-center justify-center">
+                
+                <p className="mt-8 text-destructive text-sm font-bold flex items-center justify-center">
                   <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="lucide lucide-lock mr-2"><rect width="18" height="11" x="3" y="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
                   Compra 100% segura
                 </p>
+
+                <Separator className="my-4 bg-gray-300" />
                 
                 <Button asChild size="lg" className="font-bold text-lg w-full bg-green-600 hover:bg-green-700 text-white cta-glow-green">
                   <Link href="#">GARANTIR O MEU AGORA!</Link>
