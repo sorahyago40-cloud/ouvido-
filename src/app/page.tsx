@@ -98,7 +98,7 @@ export default async function Home() {
                 <div key={index} className="bg-card border rounded-lg p-8 text-center flex flex-col items-center shadow-lg">
                   <h3 className="text-2xl font-bold text-primary">{cta.title}</h3>
                   <p className="mt-2 text-muted-foreground flex-grow">{cta.subtitle}</p>
-                  <Button asChild size="lg" variant="accent" className="font-bold w-full mt-8">
+                  <Button asChild size="lg" variant="accent" className="font-bold w-full mt-8 cta-glow">
                     <Link href="#price">GARANTIR O MEU AGORA!</Link>
                   </Button>
                 </div>
