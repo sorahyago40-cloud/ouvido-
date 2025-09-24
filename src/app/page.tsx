@@ -17,7 +17,7 @@ export default async function Home() {
             alt={heroContent.imageAlt}
             width={1920}
             height={1080}
-            className="w-full h-auto object-cover"
+            className="w-full h-auto"
             priority
             data-ai-hint={heroContent.imageHint}
           />
