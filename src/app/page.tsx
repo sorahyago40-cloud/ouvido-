@@ -10,7 +10,7 @@ export default async function Home() {
     <>
       <CountdownTimer />
       {/* Hero Section */}
-      <section className="relative w-full overflow-hidden bg-black h-[60vh] min-h-[400px]">
+      <section className="relative w-full h-[75vh] min-h-[500px] flex items-end justify-center">
         <Image
           src={heroContent.imageUrl}
           alt={heroContent.imageAlt}
@@ -19,26 +19,19 @@ export default async function Home() {
           priority
           data-ai-hint={heroContent.imageHint}
         />
-      </section>
-
-      {/* Hero Text Section */}
-      <section className="bg-secondary py-12 text-center">
-        <div className="container mx-auto">
-          <div className="max-w-3xl mx-auto">
-            <h1 
-              className="text-4xl md:text-6xl font-bold uppercase tracking-tight text-foreground"
-            >
+        <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/30 to-transparent" />
+        <div className="relative z-10 text-center text-white p-8 md:pb-16 max-w-4xl mx-auto">
+           <h1 className="text-4xl md:text-6xl font-bold uppercase tracking-tight text-white drop-shadow-lg">
               <span className="text-accent">Liberte Seu Talento Musical:</span> Domine a Música Sem <span className="text-primary">Cifras!</span>
             </h1>
             <p 
-              className="mt-4 text-lg md:text-xl font-semibold text-muted-foreground"
+              className="mt-4 text-lg md:text-xl font-semibold text-gray-200 drop-shadow-md"
             >
               {heroContent.subtitle}
             </p>
             <Button asChild size="lg" variant="accent" className="font-bold w-full max-w-md mt-8">
                 <Link href="#price">Sim! Quero Liberdade Musical!</Link>
             </Button>
-          </div>
         </div>
       </section>
 
