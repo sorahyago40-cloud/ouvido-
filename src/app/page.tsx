@@ -167,8 +167,15 @@ export default async function Home() {
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
           <section id="price" className="max-w-2xl mx-auto bg-card border rounded-2xl p-8 shadow-2xl">
             <div className="text-center">
-              <h2 className="text-3xl font-bold text-primary">OFERTA ESPECIAL PARA GARANTIR HOJE!</h2>
-              <p className="mt-4 text-2xl text-muted-foreground line-through">{price.original}</p>
+              <h2 className="text-3xl font-bold text-primary">{price.specialOfferTitle}</h2>
+              <p className="mt-2 text-yellow-500 font-semibold">{price.launchPromo}</p>
+
+              <div className="my-6">
+                <p className="text-4xl font-bold text-muted-foreground">
+                  <span className="animated-strikethrough">{price.original}</span>
+                </p>
+              </div>
+
               <p className="mt-2 text-5xl md:text-6xl font-black text-accent">{price.promo}</p>
               <p className="mt-2 text-lg font-semibold">{price.installments}</p>
               

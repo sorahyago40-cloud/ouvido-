@@ -93,4 +93,46 @@ body {
   .cta-glow-green {
     animation: glow-green 2s infinite;
   }
+
+  @keyframes draw-line {
+    from {
+      transform: scaleX(0);
+    }
+    to {
+      transform: scaleX(1);
+    }
+  }
+
+  .animated-strikethrough {
+    position: relative;
+    display: inline-block;
+  }
+
+  .animated-strikethrough::before,
+  .animated-strikethrough::after {
+    content: '';
+    position: absolute;
+    width: 100%;
+    height: 6px; /* Adjust thickness */
+    background-color: #ef4444; /* red-500 */
+    top: 50%;
+    left: 0;
+    animation-duration: 0.5s;
+    animation-fill-mode: forwards;
+    animation-timing-function: ease-in-out;
+  }
+
+  .animated-strikethrough::before {
+    transform-origin: left;
+    transform: rotate(10deg) scaleX(0);
+    animation-name: draw-line;
+    animation-delay: 0.2s;
+  }
+
+  .animated-strikethrough::after {
+    transform-origin: right;
+    transform: rotate(-10deg) scaleX(0);
+    animation-name: draw-line;
+    animation-delay: 0.4s;
+  }
 }

@@ -99,7 +99,9 @@ export const bonuses = [
 ]
 
 export const price = {
-  original: "DE R$ 197,00",
+  specialOfferTitle: "OFERTA ESPECIAL PARA GARANTIR HOJE!",
+  launchPromo: "Promoção de lançamento pode encerrar a qualquer momento.",
+  original: "DE R$ 147,00",
   promo: "POR APENAS R$ 19,90",
   installments: "OU 12X DE R$ 1,99",
   benefits: [
