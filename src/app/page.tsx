@@ -26,7 +26,7 @@ export default async function Home() {
                 className="text-4xl md:text-6xl font-bold uppercase tracking-tight text-white"
                 style={{ filter: 'drop-shadow(0 0 8px hsl(var(--primary)))' }}
               >
-                Liberte Seu Talento Musical: Domine a Música <span className="text-primary">Sem Cifras!</span>
+                <span className="text-accent">Liberte Seu Talento Musical:</span> Domine a Música <span className="text-primary">Sem Cifras!</span>
               </h1>
               <p 
                 className="mt-4 text-lg md:text-2xl font-bold text-white drop-shadow-md"
