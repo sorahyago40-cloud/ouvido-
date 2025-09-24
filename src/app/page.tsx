@@ -16,7 +16,7 @@ export default async function Home() {
             src={heroContent.imageUrl}
             alt={heroContent.imageAlt}
             fill
-            className="object-cover opacity-30"
+            className="object-cover"
             priority
             data-ai-hint={heroContent.imageHint}
           />
@@ -26,7 +26,7 @@ export default async function Home() {
             <h1 className="text-4xl md:text-6xl font-black uppercase tracking-tight drop-shadow-lg">
               Liberte Seu Talento Musical: Domine a Música Sem <span className="text-blue-400">Cifras!</span>
             </h1>
-            <p className="mt-4 text-lg md:text-xl font-semibold">
+            <p className="mt-4 text-lg md:text-xl font-semibold drop-shadow-lg">
               {heroContent.subtitle}
             </p>
             <Button asChild size="lg" variant="accent" className="font-bold w-full max-w-md mt-8">
