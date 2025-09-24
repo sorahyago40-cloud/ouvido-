@@ -178,9 +178,9 @@ export default async function Home() {
           <div className="pt-8 pb-16 md:pb-24">
             <section id="price" className="max-w-2xl mx-auto bg-card border rounded-2xl p-8 shadow-2xl">
               <div className="text-center">
-                <p className="text-lg font-bold">{price.subPrice}</p>
-                <p className="mt-1 text-5xl md:text-7xl font-black text-accent">{price.mainPrice}</p>
-                <p className="mt-2 text-lg font-bold">{price.installments}</p>
+                <p className="text-2xl font-bold">{price.subPrice}</p>
+                <p className="mt-1 text-7xl font-black text-accent">{price.mainPrice}</p>
+                <p className="mt-2 text-2xl font-bold">{price.installments}</p>
                 
                 <ul className="mt-8 space-y-3 text-left max-w-md mx-auto">
                   {price.benefits.map((benefit, i) => (
