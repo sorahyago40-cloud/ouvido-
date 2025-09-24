@@ -104,7 +104,7 @@ export const price = {
   original: "DE R$ 147,00",
   mainPrice: "R$ 19,90",
   subPrice: "POR APENAS",
-  installments: "Pagamento único",
+  installments: "PAGAMENTO ÚNICO",
   benefits: [
     "PDF COMPLETO DO MÉTODO TOCAR DE OUVIDO",
     "EXERCÍCIOS DE PERCEPÇÃO AUDITIVA PASSO A PASSO",
