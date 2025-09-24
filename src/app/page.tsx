@@ -190,18 +190,19 @@ export default async function Home() {
                       ) : (
                         <CheckCircle className="w-6 h-6 text-green-500 mr-3 flex-shrink-0" />
                       )}
-                      <span className={`text-lg ${benefit.startsWith('BÔNUS:') ? 'text-primary font-semibold' : 'font-semibold'}`}>{benefit}</span>
+                      <span className={`${benefit.startsWith('BÔNUS:') ? 'text-primary font-semibold' : 'font-semibold'}`}>{benefit}</span>
                     </li>
                   ))}
                 </ul>
-                
-                <Button asChild size="lg" className="font-bold text-lg mt-8 w-full bg-green-600 hover:bg-green-700 text-white cta-glow-green">
-                  <Link href="#">GARANTIR O MEU AGORA!</Link>
-                </Button>
-                <p className="mt-4 text-destructive text-sm font-bold flex items-center justify-center">
+
+                <p className="mt-8 mb-4 text-destructive text-sm font-bold flex items-center justify-center">
                   <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="lucide lucide-lock mr-2"><rect width="18" height="11" x="3" y="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
                   Compra 100% segura
                 </p>
+                
+                <Button asChild size="lg" className="font-bold text-lg w-full bg-green-600 hover:bg-green-700 text-white cta-glow-green">
+                  <Link href="#">GARANTIR O MEU AGORA!</Link>
+                </Button>
               </div>
             </section>
         </div>
