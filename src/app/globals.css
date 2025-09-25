@@ -83,10 +83,10 @@ body {
   
   @keyframes text-glow {
     0%, 100% {
-      text-shadow: 0 0 4px hsl(var(--accent) / 0.7), 0 0 8px hsl(var(--accent) / 0.3);
+      text-shadow: 0 0 2px hsl(var(--accent) / 0.7), 0 0 4px hsl(var(--accent) / 0.3);
     }
     50% {
-      text-shadow: 0 0 2px hsl(var(--accent) / 0.7), 0 0 4px hsl(var(--accent) / 0.3);
+      text-shadow: 0 0 1px hsl(var(--accent) / 0.7), 0 0 2px hsl(var(--accent) / 0.3);
     }
   }
 
@@ -94,16 +94,17 @@ body {
     animation: text-glow 2s infinite ease-in-out;
   }
 
-  @keyframes jump-vibrate {
-    0%, 100% { transform: translateY(0) rotate(0); }
-    20% { transform: translateY(-3px) rotate(-1deg); }
-    40% { transform: translateY(-3px) rotate(1deg); }
-    60% { transform: translateY(-3px) rotate(-1deg); }
-    80% { transform: translateY(0) rotate(1deg); }
+  @keyframes pulse-forward {
+    0%, 100% {
+      transform: scale(1);
+    }
+    50% {
+      transform: scale(1.05);
+    }
   }
 
-  .animate-jump-vibrate {
-    animation: jump-vibrate 1.5s infinite ease-in-out;
+  .animate-pulse-forward {
+    animation: pulse-forward 1.5s infinite ease-in-out;
   }
 
 

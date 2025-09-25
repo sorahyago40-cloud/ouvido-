@@ -35,7 +35,7 @@ export default async function Home() {
               >
                 {heroContent.subtitle}
               </p>
-              <Button asChild size="lg" className="font-bold mt-8 text-lg py-4 px-8 rounded-lg cta-glow animate-jump-vibrate" style={{ backgroundColor: '#ff6a00' }}>
+              <Button asChild size="lg" className="font-bold mt-8 text-lg py-4 px-8 rounded-lg cta-glow animate-pulse-forward" style={{ backgroundColor: '#ff6a00' }}>
                 <Link href="#price">QUERO DOMINAR A MÚSICA</Link>
               </Button>
             </div>
