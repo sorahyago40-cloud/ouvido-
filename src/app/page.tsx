@@ -131,8 +131,8 @@ export default async function Home() {
             <div className="max-w-4xl mx-auto">
               <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                 {forWhom.map((text, index) => (
-                  <div key={index} className="bg-accent text-accent-foreground rounded-lg p-4 text-center flex flex-col items-center justify-center shadow-lg min-h-[120px]">
-                    <p className="text-base font-bold uppercase">{text}</p>
+                  <div key={index} className="bg-accent text-accent-foreground rounded-lg p-3 py-6 text-center flex flex-col items-center justify-center shadow-lg min-h-[100px]">
+                    <p className="text-sm font-bold uppercase">{text}</p>
                   </div>
                 ))}
               </div>
@@ -150,18 +150,18 @@ export default async function Home() {
                BÔNUS <span className="text-accent">ESPECIAIS</span> PARA GARANTIR HOJE!
               </h2>
             </div>
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-5xl mx-auto">
               {bonuses.map((bonus, index) => (
-                <div key={index} className="bg-card border rounded-lg p-6 flex flex-col md:flex-row items-center gap-6 shadow-lg">
+                <div key={index} className="bg-card border rounded-lg p-6 flex flex-col items-center gap-6 shadow-lg">
                   <Image 
                     src={bonus.imageUrl}
                     alt={bonus.title}
-                    width={150}
-                    height={150}
-                    className="rounded-md object-cover"
+                    width={250}
+                    height={250}
+                    className="rounded-md object-cover w-full max-w-[250px] aspect-square"
                     data-ai-hint={bonus.imageHint}
                   />
-                  <div className="text-center md:text-left">
+                  <div className="text-center">
                     <h3 className="text-xl font-bold">{bonus.title}</h3>
                     <p className="mt-2 text-muted-foreground">{bonus.description}</p>
                     <p className="mt-4 text-3xl font-black text-green-500">GRÁTIS</p>
