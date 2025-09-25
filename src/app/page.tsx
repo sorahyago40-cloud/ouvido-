@@ -53,31 +53,29 @@ export default async function Home() {
               </h2>
             </div>
             
-            <div className="max-w-5xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-8">
+            <div className="max-w-6xl mx-auto grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-8">
               {modules.map((module, index) => (
-                <div key={index} className="bg-card p-6 rounded-lg border shadow-md hover:shadow-lg transition-shadow duration-300">
-                  <div className="flex flex-col items-center text-center md:text-left md:items-start gap-4">
-                    <div className="w-16 h-16 rounded-lg bg-primary/10 flex items-center justify-center">
-                       <Image 
-                        src={module.iconUrl} 
-                        alt={`Ícone ${module.title}`}
-                        width={40}
-                        height={40}
-                        className="object-contain"
-                       />
-                    </div>
-                    <div>
-                      <h3 className="text-xl font-bold text-primary">{module.title}</h3>
-                      <p className="mt-2 text-muted-foreground">{module.description}</p>
-                      <ul className="mt-4 space-y-2 text-left">
-                        {module.bulletPoints.map((point, i) => (
-                          <li key={i} className="flex items-start">
-                            <CheckCircle className="w-5 h-5 text-green-500 mr-2 mt-1 flex-shrink-0" />
-                            <span>{point}</span>
-                          </li>
-                        ))}
-                      </ul>
-                    </div>
+                <div key={index} className="bg-card p-6 rounded-lg border shadow-md hover:shadow-lg transition-shadow duration-300 flex flex-col">
+                  <div className="w-full aspect-square rounded-lg bg-primary/10 flex items-center justify-center mb-4 overflow-hidden">
+                     <Image 
+                      src={module.iconUrl} 
+                      alt={`Ícone ${module.title}`}
+                      width={200}
+                      height={200}
+                      className="object-contain w-full h-full"
+                     />
+                  </div>
+                  <div className="flex flex-col flex-grow">
+                    <h3 className="text-xl font-bold text-primary text-center">{module.title}</h3>
+                    <p className="mt-2 text-muted-foreground text-center flex-grow">{module.description}</p>
+                    <ul className="mt-4 space-y-2 text-left">
+                      {module.bulletPoints.map((point, i) => (
+                        <li key={i} className="flex items-start">
+                          <CheckCircle className="w-5 h-5 text-green-500 mr-2 mt-1 flex-shrink-0" />
+                          <span>{point}</span>
+                        </li>
+                      ))}
+                    </ul>
                   </div>
                 </div>
               ))}
@@ -225,3 +223,4 @@ export default async function Home() {
     
 
     
+

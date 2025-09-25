@@ -62,6 +62,26 @@ export const modules: Module[] = [
       'Toque suas músicas favoritas em rodas de amigos.',
       'Prepare-se para apresentações ao vivo.'
     ]
+  },
+  {
+    title: 'MÓDULO 5: TEORIA DESCOMPLICADA',
+    description: 'Entenda a teoria musical de forma simples e direta.',
+    iconUrl: 'https://images.unsplash.com/photo-1640595281397-108fd4b070cf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8bXVzaWMlMjB0aGVvcnl8ZW58MHx8fHwxNzU4NjM3MDA2fDA&ixlib=rb-4.1.0&q=80&w=1080',
+    bulletPoints: [
+      'Aprenda sobre escalas, campos harmônicos e intervalos.',
+      'Descubra como a teoria pode potencializar sua prática.',
+      'Esqueça os métodos chatos e aprenda de forma intuitiva.'
+    ]
+  },
+  {
+    title: 'MÓDULO 6: GUIA DE REPERTÓRIO',
+    description: 'Um passo a passo para tirar músicas de diferentes estilos.',
+    iconUrl: 'https://images.unsplash.com/photo-1573396940747-9f9950fc396e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxyZWFsJTIwbXVzaWN8ZW58MHx8fHwxNzU4NjY3MDY2fDA&ixlib=rb-4.1.0&q=80&w=1080',
+    bulletPoints: [
+      'Análise de músicas famosas (MPB, Rock, Samba).',
+      'Exercícios práticos para aplicar o método em cada estilo.',
+      'Dicas para construir seu próprio repertório de ouvido.'
+    ]
   }
 ];
 
