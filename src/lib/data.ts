@@ -46,7 +46,7 @@ export const modules: Module[] = [
   {
     title: 'MÓDULO 3: MELODIA E RITMO',
     description: 'Sinta a pulsação e cante as melodias.',
-    iconUrl: 'https://i.postimg.cc/C12VjWc8/drums.png',
+    iconUrl: 'https://i.postimg.cc/RFFXvG9Q/percepcao-corrigido.png',
     bulletPoints: [
       'Tire solos e melodias sem precisar de partitura.',
       'Desenvolva seu senso rítmico para tocar no tempo certo.',
