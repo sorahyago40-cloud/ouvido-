@@ -27,7 +27,7 @@ export default async function Home() {
               <h1 
                 className="text-4xl md:text-6xl font-bold uppercase tracking-tight"
               >
-                <span style={{ color: '#f8c257', textShadow: '0 0 10px rgba(255, 255, 255, 0.3)' }}>DOMINE QUALQUER MÚSICA </span>
+                <span className="text-accent text-glow">DOMINE QUALQUER MÚSICA </span>
                 <span style={{ color: '#ffffff' }}>SEM PRECISAR DE CIFRA.</span>
               </h1>
               <p 
