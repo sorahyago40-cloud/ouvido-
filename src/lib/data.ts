@@ -40,63 +40,57 @@ export const modules: Module[] = [
     ]
   },
   {
-    title: 'MÓDULO 3: MELODIA E RITMO',
-    description: 'Sinta a pulsação e cante as melodias.',
+    title: 'Módulo 3 – Estufa de Percepção Auditiva na Prática',
+    description: '',
     iconUrl: 'https://i.postimg.cc/RFFXvG9Q/percepcao-corrigido.png',
     bulletPoints: [
-      'Tire solos e melodias sem precisar de partitura.',
-      'Desenvolva seu senso rítmico para tocar no tempo certo.',
-      'Aplique o conhecimento em qualquer instrumento.'
+      'Aqui a ideia é treinar o ouvido em profundidade, aprendendo a separar instrumentos dentro de uma faixa musical.',
+      'Você vai desenvolver sensibilidade para reconhecer timbres, frequências e intensidades, aplicando isso diretamente na prática, sem excesso de teoria.'
     ]
   },
   {
-    title: 'MÓDULO 4: APLICAÇÃO PRÁTICA',
-    description: 'Leve seu conhecimento para o mundo real.',
+    title: 'Módulo 4 – Treinamento de Escuta com Músicas Reais',
+    description: '',
     iconUrl: 'https://i.postimg.cc/kMRL8X3N/treino-com-msc-reais.png',
     bulletPoints: [
-      'Participe de jam sessions com mais segurança.',
-      'Toque suas músicas favoritas em rodas de amigos.',
-      'Prepare-se para apresentações ao vivo.'
+      'Nada de exercícios abstratos: neste módulo, você vai praticar com músicas conhecidas de artistas como Cartola, Djavan, Lulu Santos, Garota de Ipanema e muito mais.',
+      'Assim, além de treinar, você aplica o aprendizado tocando junto com canções de verdade.'
     ]
   },
   {
-    title: 'MÓDULO 5: TEORIA DESCOMPLICADA',
-    description: 'Entenda a teoria musical de forma simples e direta.',
+    title: 'Módulo 5 – Rotinas de Treino Técnico no Seu Instrumento',
+    description: '',
     iconUrl: 'https://i.postimg.cc/J4qxH9nc/rotina.png',
     bulletPoints: [
-      'Aprenda sobre escalas, campos harmônicos e intervalos.',
-      'Descubra como a teoria pode potencializar sua prática.',
-      'Esqueça os métodos chatos e aprenda de forma intuitiva.'
+      'Aprenda a dominar técnicas como vibratos, bends, ligados, palhetada alternada e tapping, sempre com foco em clareza, controle e fluidez.',
+      'As rotinas foram organizadas para você evoluir no seu instrumento de forma sólida e progressiva.'
     ]
   },
   {
-    title: 'MÓDULO 6: GUIA DE REPERTÓRIO',
-    description: 'Um passo a passo para tirar músicas de diferentes estilos.',
+    title: 'Módulo 6 – Conceitos Teóricos Descomplicados e Aplicáveis',
+    description: '',
     iconUrl: 'https://i.postimg.cc/4xY8CWf6/teoria.png',
     bulletPoints: [
-      'Análise de músicas famosas (MPB, Rock, Samba).',
-      'Exercícios práticos para aplicar o método em cada estilo.',
-      'Dicas para construir seu próprio repertório de ouvido.'
+      'A teoria musical aqui é simples e prática: apenas o que você realmente precisa para entender o que ouve e aplicar no seu instrumento.',
+      'Escalas, harmonia e fundamentos são apresentados sem enrolação, para virar conhecimento aplicado e não apenas teoria decorada.'
     ]
   },
   {
-    title: 'MÓDULO 7: IMPROVISAÇÃO',
-    description: 'Crie solos e melodias de forma espontânea.',
+    title: 'Módulo 7 – Guia para Transformar Qualquer Música em Aprendizado Técnico',
+    description: '',
     iconUrl: 'https://i.postimg.cc/0QVmyqZb/SOLOS-E-ARRANJOS.png',
     bulletPoints: [
-      'Ferramentas para começar a improvisar hoje.',
-      'Como usar escalas e arpejos na improvisação.',
-      'Desenvolva sua assinatura musical única.'
+      'Cada música pode se tornar um exercício.',
+      'Neste módulo você vai aprender a extrair solos, levadas, arranjos e acordes, mesmo quando parecem difíceis, usando uma abordagem que respeita seu tempo de evolução.'
     ]
   },
   {
-    title: 'MÓDULO 8: COMPOSIÇÃO',
-    description: 'Transforme suas ideias em músicas completas.',
+    title: 'Módulo 8 – Método Flexível para Quem Toca em Diferentes Ambientes',
+    description: '',
     iconUrl: 'https://i.postimg.cc/RVgMpZh3/ambiente.png',
     bulletPoints: [
-      'Técnicas para criar suas próprias melodias.',
-      'Como harmonizar suas composições.',
-      'Dicas para superar o bloqueio criativo.'
+      'Seja tocando sozinho, em grupo, na igreja ou em bares, este método foi feito para se encaixar em qualquer cenário musical.',
+      'O conteúdo é tão versátil que você pode aplicar no seu estudo individual ou até usar para ensinar, se for professor.'
     ]
   }
 ];
