@@ -4,14 +4,12 @@ import Link from 'next/link';
 import { Button } from '@/components/ui/button';
 import { CheckCircle, Gift, Star } from 'lucide-react';
 import { heroContent, modules, ctaContent, bonuses, price, forWhom, benefits } from '@/lib/data';
-import CountdownTimer from '@/components/countdown-timer';
 import { Separator } from '@/components/ui/separator';
 import { Carousel, CarouselContent, CarouselItem, CarouselNext, CarouselPrevious } from '@/components/ui/carousel';
 
 export default async function Home() {
   return (
     <>
-      <CountdownTimer />
       {/* Hero Section */}
       <section className="relative w-full">
         <Image
@@ -131,10 +129,10 @@ export default async function Home() {
               </h2>
             </div>
             <div className="max-w-4xl mx-auto">
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                 {forWhom.map((text, index) => (
-                  <div key={index} className="bg-accent text-accent-foreground rounded-lg p-6 text-center flex flex-col items-center justify-center shadow-lg min-h-[140px]">
-                    <p className="text-lg font-bold uppercase">{text}</p>
+                  <div key={index} className="bg-accent text-accent-foreground rounded-lg p-4 text-center flex flex-col items-center justify-center shadow-lg min-h-[120px]">
+                    <p className="text-base font-bold uppercase">{text}</p>
                   </div>
                 ))}
               </div>
