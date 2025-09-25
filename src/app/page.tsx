@@ -49,8 +49,8 @@ export default async function Home() {
           {/* Modules Section */}
           <section id="method" className="scroll-mt-20">
             <div className="text-center mb-12">
-              <h2 className="text-3xl md:text-4xl font-bold text-white">
-                VOCÊ TERÁ <span className="text-glow">ACESSO</span> A:
+              <h2 className="text-3xl md:text-4xl font-bold text-white text-glow">
+                VOCÊ TERÁ ACESSO A:
               </h2>
             </div>
             
