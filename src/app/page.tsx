@@ -43,7 +43,7 @@ export default async function Home() {
         </div>
       </section>
 
-      <div className="py-16 md:py-24 bg-red-100">
+      <div className="py-16 md:py-24 bg-secondary">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
           {/* Modules Section */}
           <section id="method" className="scroll-mt-20">
@@ -53,22 +53,22 @@ export default async function Home() {
               </h2>
             </div>
             
-            <div className="max-w-7xl mx-auto grid grid-cols-1 sm:grid-cols-2 gap-8">
+            <div className="max-w-7xl mx-auto grid grid-cols-2 gap-4 md:gap-8">
               {modules.map((module) => (
-                <div key={module.title} className="bg-card p-6 rounded-lg border shadow-md hover:shadow-lg transition-shadow duration-300 flex flex-col col-span-1 sm:col-span-2">
+                <div key={module.title} className="bg-card p-4 md:p-6 rounded-lg border shadow-md hover:shadow-lg transition-shadow duration-300 flex flex-col">
                   <div className="w-full aspect-square rounded-lg bg-primary/10 flex items-center justify-center mb-4 overflow-hidden">
                      <Image 
                       src={module.iconUrl} 
                       alt={`Ícone ${module.title}`}
                       width={200}
                       height={200}
-                      className="object-contain w-full h-full"
+                      className="object-contain w-full h-full p-2"
                      />
                   </div>
                   <div className="flex flex-col">
-                    <h3 className="text-xl font-bold text-primary text-center">{module.title}</h3>
-                    <p className="mt-2 text-muted-foreground text-center">{module.description}</p>
-                    <ul className="mt-4 space-y-2 text-left">
+                    <h3 className="text-md md:text-xl font-bold text-primary text-center">{module.title}</h3>
+                    <p className="mt-2 text-sm text-muted-foreground text-center hidden sm:block">{module.description}</p>
+                    <ul className="mt-4 space-y-2 text-left text-sm">
                       {module.bulletPoints.map((point, i) => (
                         <li key={i} className="flex items-start">
                           <CheckCircle className="w-5 h-5 text-green-500 mr-2 mt-1 flex-shrink-0" />
@@ -81,7 +81,7 @@ export default async function Home() {
               ))}
             </div>
             {/* CTA Section */}
-            <div className="mt-12 flex justify-center">
+            <div className="py-12 flex justify-center">
               <Button asChild size="lg" className="font-bold text-lg md:text-xl py-6 md:py-8 px-6 md:px-10 rounded-lg cta-glow-green bg-green-600 hover:bg-green-700 text-white">
                 <Link href="#price">GARANTIR MEU PACK AGORA!</Link>
               </Button>
