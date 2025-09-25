@@ -117,7 +117,7 @@ export const bonuses = [
   {
     title: "Bônus 1: Comunidade Exclusiva",
     description: "Acesso a um grupo fechado para trocar experiências com outros músicos.",
-    imageUrl: images['module-8'].imageUrl,
+    imageUrl: "https://i.postimg.cc/PrbpMRC6/guia.png",
     imageHint: "music community"
   },
   {
