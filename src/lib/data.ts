@@ -26,7 +26,7 @@ export const modules: Module[] = [
   {
     title: 'MÓDULO 1: O PODER DA MUSICALIDADE',
     description: 'Desvende o potencial do seu ouvido musical.',
-    iconUrl: 'https://i.postimg.cc/kXqNfVf3/music-note.png',
+    iconUrl: 'https://i.postimg.cc/cL9W2hWS/metodo.png',
     bulletPoints: [
       'Aprenda a reproduzir as músicas que você mais gosta.',
       'Desenvolva a percepção musical para tocar com mais confiança.',
