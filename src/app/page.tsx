@@ -99,8 +99,8 @@ export default async function Home() {
             </div>
 
             {/* CTA Section */}
-            <div className="pt-12 flex justify-center">
-              <Button asChild size="lg" className="font-bold text-base md:text-xl py-4 md:py-6 px-4 md:px-8 rounded-lg cta-glow-green bg-green-600 hover:bg-green-700 text-white">
+            <div className="flex justify-center pt-8">
+              <Button asChild size="lg" className="font-bold text-base md:text-lg py-3 md:py-4 px-4 md:px-6 rounded-lg cta-glow-green bg-green-600 hover:bg-green-700 text-white">
                 <Link href="#price">GARANTIR MEU PACK AGORA!</Link>
               </Button>
             </div>
