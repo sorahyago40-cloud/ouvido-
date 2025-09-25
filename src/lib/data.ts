@@ -87,7 +87,7 @@ export const modules: Module[] = [
   {
     title: 'MÓDULO 7: IMPROVISAÇÃO',
     description: 'Crie solos e melodias de forma espontânea.',
-    iconUrl: images['module-7'].imageUrl,
+    iconUrl: 'https://i.postimg.cc/0QVmyqZb/SOLOS-E-ARRANJOS.png',
     bulletPoints: [
       'Ferramentas para começar a improvisar hoje.',
       'Como usar escalas e arpejos na improvisação.',
