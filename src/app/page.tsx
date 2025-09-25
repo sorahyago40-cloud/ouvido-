@@ -55,7 +55,7 @@ export default async function Home() {
             
             <div className="max-w-7xl mx-auto grid grid-cols-1 sm:grid-cols-2 gap-8">
               {modules.map((module) => (
-                <div key={module.title} className="bg-card p-6 rounded-lg border shadow-md hover:shadow-lg transition-shadow duration-300 flex flex-col">
+                <div key={module.title} className="bg-card p-6 rounded-lg border shadow-md hover:shadow-lg transition-shadow duration-300 flex flex-col col-span-1 sm:col-span-2">
                   <div className="w-full aspect-square rounded-lg bg-primary/10 flex items-center justify-center mb-4 overflow-hidden">
                      <Image 
                       src={module.iconUrl} 
@@ -82,7 +82,7 @@ export default async function Home() {
             </div>
             {/* CTA Section */}
             <div className="mt-12 flex justify-center">
-              <Button asChild size="lg" className="font-bold text-xl py-8 px-10 rounded-lg cta-glow-green bg-green-600 hover:bg-green-700 text-white">
+              <Button asChild size="lg" className="font-bold text-lg md:text-xl py-6 md:py-8 px-6 md:px-10 rounded-lg cta-glow-green bg-green-600 hover:bg-green-700 text-white">
                 <Link href="#price">GARANTIR MEU PACK AGORA!</Link>
               </Button>
             </div>
