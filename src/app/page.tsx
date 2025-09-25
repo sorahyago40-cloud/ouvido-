@@ -142,7 +142,7 @@ export default async function Home() {
       </div>
 
       {/* Bonus Section */}
-      <div className="py-16 md:py-24" style={{ backgroundColor: '#2e435a' }}>
+      <div className="py-16 md:py-24" style={{ backgroundColor: '#780606' }}>
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
           <section>
             <div className="text-center mb-12">
