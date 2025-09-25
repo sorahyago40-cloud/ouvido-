@@ -67,7 +67,7 @@ export const modules: Module[] = [
   {
     title: 'MÓDULO 5: TEORIA DESCOMPLICADA',
     description: 'Entenda a teoria musical de forma simples e direta.',
-    iconUrl: 'https://images.unsplash.com/photo-1640595281397-108fd4b070cf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8bXVzaWMlMjB0aGVvcnl8ZW58MHx8fHwxNzU4NjM3MDA2fDA&ixlib=rb-4.1.0&q=80&w=1080',
+    iconUrl: 'https://i.postimg.cc/J4qxH9nc/rotina.png',
     bulletPoints: [
       'Aprenda sobre escalas, campos harmônicos e intervalos.',
       'Descubra como a teoria pode potencializar sua prática.',
