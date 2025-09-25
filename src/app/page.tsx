@@ -150,23 +150,17 @@ export default async function Home() {
                BÔNUS <span className="text-accent">ESPECIAIS</span> PARA GARANTIR HOJE!
               </h2>
             </div>
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-5xl mx-auto">
+            <div className="flex justify-center items-center gap-8 flex-wrap">
               {bonuses.map((bonus, index) => (
-                <div key={index} className="bg-card border rounded-lg p-4 flex flex-col items-center gap-4 shadow-lg">
-                  <Image 
-                    src={bonus.imageUrl}
-                    alt={bonus.title}
-                    width={250}
-                    height={250}
-                    className="rounded-md object-cover w-full max-w-[250px] aspect-square"
-                    data-ai-hint={bonus.imageHint}
-                  />
-                  <div className="text-center">
-                    <h3 className="text-xl font-bold">{bonus.title}</h3>
-                    <p className="mt-2 text-muted-foreground">{bonus.description}</p>
-                    <p className="mt-4 text-3xl font-black text-green-500">GRÁTIS</p>
-                  </div>
-                </div>
+                <Image 
+                  key={index}
+                  src={bonus.imageUrl}
+                  alt={bonus.title}
+                  width={250}
+                  height={250}
+                  className="rounded-md object-cover shadow-lg"
+                  data-ai-hint={bonus.imageHint}
+                />
               ))}
             </div>
           </section>
