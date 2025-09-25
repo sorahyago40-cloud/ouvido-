@@ -80,17 +80,16 @@ export default async function Home() {
                 </div>
               ))}
             </div>
+            {/* CTA Section */}
+            <div className="mt-12 flex justify-center">
+              <Button asChild size="lg" className="font-bold text-xl py-8 px-10 rounded-lg cta-glow-green bg-green-600 hover:bg-green-700 text-white">
+                <Link href="#price">GARANTIR MEU PACK AGORA!</Link>
+              </Button>
+            </div>
           </section>
         </div>
       </div>
       
-      {/* CTA Section */}
-      <div className="py-12 bg-red-100 flex justify-center">
-        <Button asChild size="lg" className="font-bold text-xl py-8 px-10 rounded-lg cta-glow-green bg-green-600 hover:bg-green-700 text-white">
-          <Link href="#price">GARANTIR MEU PACK AGORA!</Link>
-        </Button>
-      </div>
-
       {/* Benefits Section */}
       <div className="py-16 md:py-24" style={{ backgroundColor: '#2e435a' }}>
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
