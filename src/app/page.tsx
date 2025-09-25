@@ -133,8 +133,8 @@ export default async function Home() {
             <div className="max-w-4xl mx-auto">
               <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
                 {forWhom.map((text, index) => (
-                  <div key={index} className="bg-accent text-accent-foreground rounded-lg p-8 text-center flex flex-col items-center justify-center shadow-lg min-h-[180px]">
-                    <p className="text-2xl font-bold uppercase">{text}</p>
+                  <div key={index} className="bg-accent text-accent-foreground rounded-lg p-6 text-center flex flex-col items-center justify-center shadow-lg min-h-[140px]">
+                    <p className="text-lg font-bold uppercase">{text}</p>
                   </div>
                 ))}
               </div>
