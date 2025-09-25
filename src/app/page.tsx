@@ -65,9 +65,9 @@ export default async function Home() {
                       className="object-contain w-full h-full"
                      />
                   </div>
-                  <div className="flex flex-col flex-grow">
+                  <div className="flex flex-col">
                     <h3 className="text-xl font-bold text-primary text-center">{module.title}</h3>
-                    <p className="mt-2 text-muted-foreground text-center flex-grow">{module.description}</p>
+                    <p className="mt-2 text-muted-foreground text-center">{module.description}</p>
                     <ul className="mt-4 space-y-2 text-left">
                       {module.bulletPoints.map((point, i) => (
                         <li key={i} className="flex items-start">
