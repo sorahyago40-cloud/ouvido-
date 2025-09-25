@@ -25,8 +25,8 @@ export type Module = {
 
 export const modules: Module[] = [
   {
-    title: 'MÓDULO 1: O PODER DA MUSICALIDADE',
-    description: 'Desvende o potencial do seu ouvido musical.',
+    title: 'Módulo 1 – Método Prático para Desenvolver o Ouvido Musical',
+    description: 'Você vai aprender a treinar o ouvido de forma intuitiva, reconhecendo acordes, riffs, frases, solos e arranjos em qualquer estilo. Tudo direto na escuta, sem depender de cifras ou partituras, desenvolvendo uma percepção musical mais natural.',
     iconUrl: 'https://i.postimg.cc/cL9W2hWS/metodo.png',
     bulletPoints: [
       'Aprenda a reproduzir as músicas que você mais gosta.',
