@@ -44,7 +44,7 @@ export default async function Home() {
         </div>
       </section>
 
-      <div className="py-16 md:py-24" style={{ backgroundColor: '#6b0000' }}>
+      <div className="py-16 md:py-24" style={{ backgroundColor: '#2e435a' }}>
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
           {/* Modules Section */}
           <section id="method" className="scroll-mt-20">
@@ -77,7 +77,7 @@ export default async function Home() {
                             />
                           </div>
                           <div className="flex flex-col flex-grow">
-                            <h3 className={`text-md md:text-xl font-bold text-center ${index === 0 ? 'text-primary' : ''} ${index === 1 ? 'text-[#000080]' : ''}`}>{module.title}</h3>
+                            <h3 className="text-md md:text-xl font-bold text-center text-[#000080]">{module.title}</h3>
                             {index === 0 ? (
                                <div className="mt-2 text-sm text-center flex-grow font-bold">{module.description}</div>
                             ) : (
