@@ -31,7 +31,7 @@ export const modules: Module[] = [
     bulletPoints: []
   },
   {
-    title: '🎶 Módulo 2 – Exercícios Progressivos que Funcionam em Qualquer Instrumento',
+    title: 'Módulo 2 – Exercícios Progressivos que Funcionam em Qualquer Instrumento',
     description: '',
     iconUrl: 'https://i.postimg.cc/QtxnHhg7/cifra.png',
     bulletPoints: [
