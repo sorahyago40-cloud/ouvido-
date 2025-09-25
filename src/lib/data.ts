@@ -77,7 +77,7 @@ export const modules: Module[] = [
   {
     title: 'MÓDULO 6: GUIA DE REPERTÓRIO',
     description: 'Um passo a passo para tirar músicas de diferentes estilos.',
-    iconUrl: 'https://images.unsplash.com/photo-1573396940747-9f9950fc396e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxyZWFsJTIwbXVzaWN8ZW58MHx8fHwxNzU4NjY3MDY2fDA&ixlib=rb-4.1.0&q=80&w=1080',
+    iconUrl: 'https://i.postimg.cc/4xY8CWf6/teoria.png',
     bulletPoints: [
       'Análise de músicas famosas (MPB, Rock, Samba).',
       'Exercícios práticos para aplicar o método em cada estilo.',
