@@ -152,7 +152,7 @@ export default async function Home() {
             </div>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-5xl mx-auto">
               {bonuses.map((bonus, index) => (
-                <div key={index} className="bg-card border rounded-lg p-6 flex flex-col items-center gap-6 shadow-lg">
+                <div key={index} className="bg-card border rounded-lg p-4 flex flex-col items-center gap-4 shadow-lg">
                   <Image 
                     src={bonus.imageUrl}
                     alt={bonus.title}
