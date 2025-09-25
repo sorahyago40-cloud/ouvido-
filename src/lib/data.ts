@@ -97,7 +97,7 @@ export const modules: Module[] = [
   {
     title: 'MÓDULO 8: COMPOSIÇÃO',
     description: 'Transforme suas ideias em músicas completas.',
-    iconUrl: images['module-8'].imageUrl,
+    iconUrl: 'https://i.postimg.cc/RVgMpZh3/ambiente.png',
     bulletPoints: [
       'Técnicas para criar suas próprias melodias.',
       'Como harmonizar suas composições.',
