@@ -44,12 +44,12 @@ export default async function Home() {
         </div>
       </section>
 
-      <div className="py-16 md:py-24 bg-secondary">
+      <div className="py-16 md:py-24 bg-red-600">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
           {/* Modules Section */}
           <section id="method" className="scroll-mt-20">
             <div className="text-center mb-12">
-              <h2 className="text-3xl md:text-4xl font-bold text-foreground">
+              <h2 className="text-3xl md:text-4xl font-bold text-white">
                 VOCÊ TERÁ <span className="text-accent text-glow">ACESSO</span> A:
               </h2>
             </div>
@@ -99,8 +99,8 @@ export default async function Home() {
             </div>
 
             {/* CTA Section */}
-            <div className="py-12 flex justify-center">
-              <Button asChild size="lg" className="font-bold text-lg md:text-xl py-6 md:py-8 px-6 md:px-10 rounded-lg cta-glow-green bg-green-600 hover:bg-green-700 text-white">
+            <div className="pt-12 flex justify-center">
+              <Button asChild size="lg" className="font-bold text-base md:text-xl py-4 md:py-6 px-4 md:px-8 rounded-lg cta-glow-green bg-green-600 hover:bg-green-700 text-white">
                 <Link href="#price">GARANTIR MEU PACK AGORA!</Link>
               </Button>
             </div>
