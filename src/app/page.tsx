@@ -6,6 +6,7 @@ import { CheckCircle, Gift, Star } from 'lucide-react';
 import { heroContent, modules, ctaContent, bonuses, price, forWhom, benefits } from '@/lib/data';
 import CountdownTimer from '@/components/countdown-timer';
 import { Separator } from '@/components/ui/separator';
+import { Carousel, CarouselContent, CarouselItem, CarouselNext, CarouselPrevious } from '@/components/ui/carousel';
 
 export default async function Home() {
   return (
@@ -53,33 +54,50 @@ export default async function Home() {
               </h2>
             </div>
             
-            <div className="max-w-7xl mx-auto grid grid-cols-2 gap-4 md:gap-8">
-              {modules.map((module) => (
-                <div key={module.title} className="bg-card p-4 md:p-6 rounded-lg border shadow-md hover:shadow-lg transition-shadow duration-300 flex flex-col">
-                  <div className="w-full aspect-square rounded-lg bg-primary/10 flex items-center justify-center mb-4 overflow-hidden">
-                     <Image 
-                      src={module.iconUrl} 
-                      alt={`Ícone ${module.title}`}
-                      width={200}
-                      height={200}
-                      className="object-contain w-full h-full p-2"
-                     />
-                  </div>
-                  <div className="flex flex-col">
-                    <h3 className="text-md md:text-xl font-bold text-primary text-center">{module.title}</h3>
-                    <p className="mt-2 text-sm text-muted-foreground text-center hidden sm:block">{module.description}</p>
-                    <ul className="mt-4 space-y-2 text-left text-sm">
-                      {module.bulletPoints.map((point, i) => (
-                        <li key={i} className="flex items-start">
-                          <CheckCircle className="w-5 h-5 text-green-500 mr-2 mt-1 flex-shrink-0" />
-                          <span>{point}</span>
-                        </li>
-                      ))}
-                    </ul>
-                  </div>
-                </div>
-              ))}
+            <div className="max-w-7xl mx-auto flex justify-center">
+              <Carousel 
+                opts={{
+                  align: "start",
+                  loop: true,
+                }}
+                className="w-full max-w-sm md:max-w-2xl lg:max-w-4xl"
+              >
+                <CarouselContent>
+                  {modules.map((module) => (
+                    <CarouselItem key={module.title} className="md:basis-1/2 lg:basis-1/3">
+                      <div className="p-1 h-full">
+                        <div className="bg-card p-4 md:p-6 rounded-lg border shadow-md hover:shadow-lg transition-shadow duration-300 flex flex-col h-full">
+                          <div className="w-full aspect-square rounded-lg bg-primary/10 flex items-center justify-center mb-4 overflow-hidden">
+                            <Image 
+                              src={module.iconUrl} 
+                              alt={`Ícone ${module.title}`}
+                              width={200}
+                              height={200}
+                              className="object-contain w-full h-full p-2"
+                            />
+                          </div>
+                          <div className="flex flex-col flex-grow">
+                            <h3 className="text-md md:text-xl font-bold text-primary text-center">{module.title}</h3>
+                            <p className="mt-2 text-sm text-muted-foreground text-center hidden sm:block flex-grow">{module.description}</p>
+                            <ul className="mt-4 space-y-2 text-left text-sm">
+                              {module.bulletPoints.map((point, i) => (
+                                <li key={i} className="flex items-start">
+                                  <CheckCircle className="w-5 h-5 text-green-500 mr-2 mt-1 flex-shrink-0" />
+                                  <span>{point}</span>
+                                </li>
+                              ))}
+                            </ul>
+                          </div>
+                        </div>
+                      </div>
+                    </CarouselItem>
+                  ))}
+                </CarouselContent>
+                <CarouselPrevious className="hidden md:flex" />
+                <CarouselNext className="hidden md:flex" />
+              </Carousel>
             </div>
+
             {/* CTA Section */}
             <div className="py-12 flex justify-center">
               <Button asChild size="lg" className="font-bold text-lg md:text-xl py-6 md:py-8 px-6 md:px-10 rounded-lg cta-glow-green bg-green-600 hover:bg-green-700 text-white">
