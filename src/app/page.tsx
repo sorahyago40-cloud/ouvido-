@@ -44,7 +44,7 @@ export default async function Home() {
         </div>
       </section>
 
-      <div className="py-16 md:py-24 bg-[#2e435a]">
+      <div className="py-16 md:py-24" style={{ backgroundColor: '#2e435a' }}>
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
           {/* Modules Section */}
           <section id="method" className="scroll-mt-20">
