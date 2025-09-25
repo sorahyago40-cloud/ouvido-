@@ -23,24 +23,6 @@ export default async function Home() {
             priority
             data-ai-hint={heroContent.imageHint}
           />
-          <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-black/10 flex items-end justify-center">
-            <div className="relative z-10 text-center text-white p-4 pb-16 max-w-4xl mx-auto">
-              <h1 
-                className="text-4xl md:text-6xl font-bold uppercase tracking-tight"
-              >
-                <span className="text-accent text-glow">DOMINE QUALQUER MÚSICA </span>
-                <span style={{ color: '#ffffff' }}>SEM PRECISAR DE CIFRA.</span>
-              </h1>
-              <p 
-                className="mt-4 text-lg md:text-2xl font-bold text-white drop-shadow-md"
-              >
-                {heroContent.subtitle}
-              </p>
-              <Button asChild size="lg" className="font-bold mt-8 text-lg py-4 px-8 rounded-lg cta-glow animate-pulse-forward" style={{ backgroundColor: '#ff6a00' }}>
-                <Link href="#price">QUERO DOMINAR A MÚSICA</Link>
-              </Button>
-            </div>
-          </div>
         </div>
       </section>
 
