@@ -36,7 +36,7 @@ export const modules: Module[] = [
   {
     title: 'MÓDULO 2: TREINAMENTO HARMÔNICO',
     description: 'Domine os acordes e as progressões.',
-    iconUrl: 'https://i.postimg.cc/L5YwLg0H/guitar.png',
+    iconUrl: 'https://i.postimg.cc/QtxnHhg7/cifra.png',
     bulletPoints: [
       'Identifique acordes de ouvido em qualquer música.',
       'Entenda como as harmonias funcionam na prática.',
