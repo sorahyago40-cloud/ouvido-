@@ -1,3 +1,4 @@
+
 import type { ImagePlaceholder } from './placeholder-images';
 import { PlaceHolderImages } from './placeholder-images';
 
@@ -56,7 +57,7 @@ export const modules: Module[] = [
   {
     title: 'MÓDULO 4: APLICAÇÃO PRÁTICA',
     description: 'Leve seu conhecimento para o mundo real.',
-    iconUrl: 'https://i.postimg.cc/44pPB3yW/stage.png',
+    iconUrl: 'https://i.postimg.cc/kMRL8X3N/treino-com-msc-reais.png',
     bulletPoints: [
       'Participe de jam sessions com mais segurança.',
       'Toque suas músicas favoritas em rodas de amigos.',
