@@ -31,13 +31,12 @@ export const modules: Module[] = [
     bulletPoints: []
   },
   {
-    title: 'MÓDULO 2: TREINAMENTO HARMÔNICO',
-    description: 'Domine os acordes e as progressões.',
+    title: '🎶 Módulo 2 – Exercícios Progressivos que Funcionam em Qualquer Instrumento',
+    description: '',
     iconUrl: 'https://i.postimg.cc/QtxnHhg7/cifra.png',
     bulletPoints: [
-      'Identifique acordes de ouvido em qualquer música.',
-      'Entenda como as harmonias funcionam na prática.',
-      'Crie seus próprios arranjos e improvisos.'
+      'Uma sequência de treinos graduais pensados para se adaptar a qualquer instrumento — do violão ao sax, da guitarra ao teclado.',
+      'Os exercícios foram planejados para serem aplicados em qualquer música e contexto, acelerando seu domínio musical.'
     ]
   },
   {

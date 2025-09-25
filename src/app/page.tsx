@@ -44,7 +44,7 @@ export default async function Home() {
         </div>
       </section>
 
-      <div className="py-16 md:py-24" style={{ backgroundColor: '#6A0B0B' }}>
+      <div className="py-16 md:py-24" style={{ backgroundColor: '#6b0000' }}>
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
           {/* Modules Section */}
           <section id="method" className="scroll-mt-20">
@@ -82,12 +82,11 @@ export default async function Home() {
                                <div className="mt-2 text-sm text-center flex-grow font-bold">{module.description}</div>
                             ) : (
                               <>
-                                <p className="mt-2 text-sm text-muted-foreground text-center hidden sm:block flex-grow">{module.description}</p>
                                 <ul className="mt-4 space-y-2 text-left text-sm">
                                   {module.bulletPoints.map((point, i) => (
                                     <li key={i} className="flex items-start">
                                       <CheckCircle className="w-5 h-5 text-green-500 mr-2 mt-1 flex-shrink-0" />
-                                      <span>{point}</span>
+                                      <span className="font-bold">{point}</span>
                                     </li>
                                   ))}
                                 </ul>
