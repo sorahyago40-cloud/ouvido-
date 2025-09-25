@@ -86,7 +86,7 @@ export default async function Home() {
       
       {/* CTA Section */}
       <div className="py-12 bg-red-100 flex justify-center">
-        <Button asChild size="lg" className="font-bold text-xl py-8 px-10 rounded-lg cta-glow animate-pulse-forward" variant="accent">
+        <Button asChild size="lg" className="font-bold text-xl py-8 px-10 rounded-lg cta-glow-green bg-green-600 hover:bg-green-700 text-white">
           <Link href="#price">GARANTIR MEU PACK AGORA!</Link>
         </Button>
       </div>
