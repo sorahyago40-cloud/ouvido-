@@ -82,6 +82,26 @@ export const modules: Module[] = [
       'Exercícios práticos para aplicar o método em cada estilo.',
       'Dicas para construir seu próprio repertório de ouvido.'
     ]
+  },
+  {
+    title: 'MÓDULO 7: IMPROVISAÇÃO',
+    description: 'Crie solos e melodias de forma espontânea.',
+    iconUrl: images['module-7'].imageUrl,
+    bulletPoints: [
+      'Ferramentas para começar a improvisar hoje.',
+      'Como usar escalas e arpejos na improvisação.',
+      'Desenvolva sua assinatura musical única.'
+    ]
+  },
+  {
+    title: 'MÓDULO 8: COMPOSIÇÃO',
+    description: 'Transforme suas ideias em músicas completas.',
+    iconUrl: images['module-8'].imageUrl,
+    bulletPoints: [
+      'Técnicas para criar suas próprias melodias.',
+      'Como harmonizar suas composições.',
+      'Dicas para superar o bloqueio criativo.'
+    ]
   }
 ];
 

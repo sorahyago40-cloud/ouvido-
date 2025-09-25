@@ -53,7 +53,7 @@ export default async function Home() {
               </h2>
             </div>
             
-            <div className="max-w-6xl mx-auto grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-8">
+            <div className="max-w-7xl mx-auto grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-8">
               {modules.map((module, index) => (
                 <div key={index} className="bg-card p-6 rounded-lg border shadow-md hover:shadow-lg transition-shadow duration-300 flex flex-col">
                   <div className="w-full aspect-square rounded-lg bg-primary/10 flex items-center justify-center mb-4 overflow-hidden">
@@ -219,8 +219,3 @@ export default async function Home() {
     </>
   );
 }
-
-    
-
-    
-
