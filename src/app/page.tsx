@@ -44,7 +44,7 @@ export default async function Home() {
         </div>
       </section>
 
-      <div className="py-16 md:py-24 bg-[#8B0000]">
+      <div className="py-16 md:py-24 bg-[#2e435a]">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
           {/* Modules Section */}
           <section id="method" className="scroll-mt-20">
@@ -63,7 +63,7 @@ export default async function Home() {
                 className="w-full max-w-sm md:max-w-2xl lg:max-w-4xl"
               >
                 <CarouselContent>
-                  {modules.map((module) => (
+                  {modules.map((module, index) => (
                     <CarouselItem key={module.title} className="md:basis-1/2 lg:basis-1/3">
                       <div className="p-1 h-full">
                         <div className="bg-card p-4 md:p-6 rounded-lg border shadow-md hover:shadow-lg transition-shadow duration-300 flex flex-col h-full">
@@ -77,16 +77,22 @@ export default async function Home() {
                             />
                           </div>
                           <div className="flex flex-col flex-grow">
-                            <h3 className="text-md md:text-xl font-bold text-primary text-center">{module.title}</h3>
-                            <p className="mt-2 text-sm text-muted-foreground text-center hidden sm:block flex-grow">{module.description}</p>
-                            <ul className="mt-4 space-y-2 text-left text-sm">
-                              {module.bulletPoints.map((point, i) => (
-                                <li key={i} className="flex items-start">
-                                  <CheckCircle className="w-5 h-5 text-green-500 mr-2 mt-1 flex-shrink-0" />
-                                  <span>{point}</span>
-                                </li>
-                              ))}
-                            </ul>
+                            <h3 className={`text-md md:text-xl font-bold text-center ${index === 0 ? 'text-primary' : ''}`}>{module.title}</h3>
+                            {index === 0 ? (
+                               <div className="mt-2 text-sm text-center flex-grow font-bold">{module.description}</div>
+                            ) : (
+                              <>
+                                <p className="mt-2 text-sm text-muted-foreground text-center hidden sm:block flex-grow">{module.description}</p>
+                                <ul className="mt-4 space-y-2 text-left text-sm">
+                                  {module.bulletPoints.map((point, i) => (
+                                    <li key={i} className="flex items-start">
+                                      <CheckCircle className="w-5 h-5 text-green-500 mr-2 mt-1 flex-shrink-0" />
+                                      <span>{point}</span>
+                                    </li>
+                                  ))}
+                                </ul>
+                              </>
+                            )}
                           </div>
                         </div>
                       </div>
