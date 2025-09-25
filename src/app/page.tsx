@@ -142,12 +142,12 @@ export default async function Home() {
       </div>
 
       {/* Bonus Section */}
-      <div className="py-16 md:py-24 bg-background">
+      <div className="py-16 md:py-24" style={{ backgroundColor: '#2e435a' }}>
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
           <section>
             <div className="text-center mb-12">
-              <h2 className="text-3xl md:text-4xl font-bold">
-               BÔNUS <span className="text-accent">ESPECIAIS</span> PARA GARANTIR HOJE!
+              <h2 className="text-3xl md:text-4xl font-bold text-white">
+               BÔNUS <span className="text-white">ESPECIAIS</span> PARA GARANTIR HOJE!
               </h2>
             </div>
             <div className="flex justify-center items-center gap-8 flex-wrap">
@@ -221,3 +221,5 @@ export default async function Home() {
     </>
   );
 }
+
+    
