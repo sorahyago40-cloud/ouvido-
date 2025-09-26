@@ -41,37 +41,37 @@ export const modules: Module[] = [
   },
   {
     title: 'Módulo 3 – Estufa de Percepção Auditiva na Prática',
-    description: 'Aqui a ideia é treinar o ouvido em profundidade, aprendendo a separar instrumentos dentro de uma faixa musical. Você vai desenvolver sensibilidade para reconhecer timbres, frequências e intensidades, aplicando isso diretamente na prática, sem excesso de teoria.',
+    description: 'Aqui a ideia é treinar o ouvido em profundidade, aprendendo a separar instrumentos dentro de uma faixa musical.\nVocê vai desenvolver sensibilidade para reconhecer timbres, frequências e intensidades, aplicando isso diretamente na prática, sem excesso de teoria.',
     iconUrl: 'https://i.postimg.cc/RFFXvG9Q/percepcao-corrigido.png',
     bulletPoints: []
   },
   {
-    title: 'Módulo 4 – Treinamento de Escuta com Músicas Reais',
-    description: 'Nada de exercícios abstratos: neste módulo, você vai praticar com músicas conhecidas de artistas como Cartola, Djavan, Lulu Santos, Garota de Ipanema e muito mais. Assim, além de treinar, você aplica o aprendizado tocando junto com canções de verdade.',
+    title: '🎼 Módulo 4 – Treinamento de Escuta com Músicas Reais',
+    description: 'Nada de exercícios abstratos: neste módulo, você vai praticar com músicas conhecidas de artistas como Cartola, Djavan, Lulu Santos, Garota de Ipanema e muito mais.\nAssim, além de treinar, você aplica o aprendizado tocando junto com canções de verdade.',
     iconUrl: 'https://i.postimg.cc/kMRL8X3N/treino-com-msc-reais.png',
     bulletPoints: []
   },
   {
-    title: 'Módulo 5 – Rotinas de Treino Técnico no Seu Instrumento',
-    description: 'Aprenda a dominar técnicas como vibratos, bends, ligados, palhetada alternada e tapping, sempre com foco em clareza, controle e fluidez. As rotinas foram organizadas para você evoluir no seu instrumento de forma sólida e progressiva.',
+    title: '🎸 Módulo 5 – Rotinas de Treino Técnico no Seu Instrumento',
+    description: 'Aprenda a dominar técnicas como vibratos, bends, ligados, palhetada alternada e tapping, sempre com foco em clareza, controle e fluidez.\nAs rotinas foram organizadas para você evoluir no seu instrumento de forma sólida e progressiva.',
     iconUrl: 'https://i.postimg.cc/J4qxH9nc/rotina.png',
     bulletPoints: []
   },
   {
-    title: 'Módulo 6 – Conceitos Teóricos Descomplicados e Aplicáveis',
-    description: 'A teoria musical aqui é simples e prática: apenas o que você realmente precisa para entender o que ouve e aplicar no seu instrumento. Escalas, harmonia e fundamentos são apresentados sem enrolação, para virar conhecimento aplicado e não apenas teoria decorada.',
+    title: '📚 Módulo 6 – Conceitos Teóricos Descomplicados e Aplicáveis',
+    description: 'A teoria musical aqui é simples e prática: apenas o que você realmente precisa para entender o que ouve e aplicar no seu instrumento.\nEscalas, harmonia e fundamentos são apresentados sem enrolação, para virar conhecimento aplicado e não apenas teoria decorada.',
     iconUrl: 'https://i.postimg.cc/4xY8CWf6/teoria.png',
     bulletPoints: []
   },
   {
-    title: 'Módulo 7 – Guia para Transformar Qualquer Música em Aprendizado Técnico',
-    description: 'Cada música pode se tornar um exercício. Neste módulo você vai aprender a extrair solos, levadas, arranjos e acordes, mesmo quando parecem difíceis, usando uma abordagem que respeita seu tempo de evolução.',
+    title: '🎶 Módulo 7 – Guia para Transformar Qualquer Música em Aprendizado Técnico',
+    description: 'Cada música pode se tornar um exercício.\nNeste módulo você vai aprender a extrair solos, levadas, arranjos e acordes, mesmo quando parecem difíceis, usando uma abordagem que respeita seu tempo de evolução.',
     iconUrl: 'https://i.postimg.cc/0QVmyqZb/SOLOS-E-ARRANJOS.png',
     bulletPoints: []
   },
   {
-    title: 'Módulo 8 – Método Flexível para Quem Toca em Diferentes Ambientes',
-    description: 'Seja tocando sozinho, em grupo, na igreja ou em bares, este método foi feito para se encaixar em qualquer cenário musical. O conteúdo é tão versátil que você pode aplicar no seu estudo individual ou até usar para ensinar, se for professor.',
+    title: '🎤 Módulo 8 – Método Flexível para Quem Toca em Diferentes Ambientes',
+    description: 'Seja tocando sozinho, em grupo, na igreja ou em bares, este método foi feito para se encaixar em qualquer cenário musical.\nO conteúdo é tão versátil que você pode aplicar no seu estudo individual ou até usar para ensinar, se for professor.',
     iconUrl: 'https://i.postimg.cc/RVgMpZh3/ambiente.png',
     bulletPoints: []
   }

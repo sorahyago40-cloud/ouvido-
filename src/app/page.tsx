@@ -57,19 +57,17 @@ export default async function Home() {
                           </div>
                           <div className="flex flex-col flex-grow">
                             <h3 className="text-md md:text-xl font-bold text-center text-[#000080]">{module.title}</h3>
-                            {index === 0 ? (
-                               <div className="mt-2 text-sm text-center flex-grow font-bold">{module.description}</div>
+                            {module.bulletPoints && module.bulletPoints.length > 0 ? (
+                               <ul className="mt-4 space-y-2 text-left text-sm">
+                                {module.bulletPoints.map((point, i) => (
+                                  <li key={i} className="flex items-start">
+                                    <CheckCircle className="w-5 h-5 text-green-500 mr-2 mt-1 flex-shrink-0" />
+                                    <span className="font-bold">{point}</span>
+                                  </li>
+                                ))}
+                              </ul>
                             ) : (
-                              <>
-                                <ul className="mt-4 space-y-2 text-left text-sm">
-                                  {module.bulletPoints.map((point, i) => (
-                                    <li key={i} className="flex items-start">
-                                      <CheckCircle className="w-5 h-5 text-green-500 mr-2 mt-1 flex-shrink-0" />
-                                      <span className="font-bold">{point}</span>
-                                    </li>
-                                  ))}
-                                </ul>
-                              </>
+                              <p className="mt-2 text-sm text-center flex-grow font-bold whitespace-pre-line">{module.description}</p>
                             )}
                           </div>
                         </div>
