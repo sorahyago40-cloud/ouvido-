@@ -181,25 +181,25 @@ export default async function Home() {
           <div className="pb-16 md:pb-24">
             <section id="price" className="max-w-2xl mx-auto bg-card border rounded-2xl p-4 md:p-8 shadow-2xl animate-pulse-forward">
               <div className="text-center">
-                <p className="text-xl md:text-2xl font-bold">{price.subPrice}</p>
-                <p className="mt-1 text-7xl md:text-8xl font-black text-accent">{price.mainPrice}</p>
-                <p className="mt-2 text-xl md:text-2xl font-bold">{price.installments}</p>
+                <p className="text-lg md:text-2xl font-bold">{price.subPrice}</p>
+                <p className="mt-1 text-6xl md:text-8xl font-black text-accent">{price.mainPrice}</p>
+                <p className="mt-2 text-lg md:text-2xl font-bold">{price.installments}</p>
                 <Separator className="my-4 bg-gray-300" />
                 
-                <ul className="mt-8 space-y-3 text-left max-w-md mx-auto">
+                <ul className="mt-6 space-y-2 text-left max-w-md mx-auto text-sm md:text-base">
                   {price.benefits.map((benefit, i) => (
                     <li key={i} className="flex items-center">
                       {benefit.startsWith('BÔNUS:') ? (
-                        <Gift className="w-6 h-6 text-primary mr-3 flex-shrink-0" />
+                        <Gift className="w-5 h-5 md:w-6 md:h-6 text-primary mr-2 md:mr-3 flex-shrink-0" />
                       ) : (
-                        <CheckCircle className="w-6 h-6 text-green-500 mr-3 flex-shrink-0" />
+                        <CheckCircle className="w-5 h-5 md:w-6 md:h-6 text-green-500 mr-2 md:mr-3 flex-shrink-0" />
                       )}
                       <span className={`${benefit.startsWith('BÔNUS:') ? 'text-primary font-semibold' : 'font-semibold'}`}>{benefit}</span>
                     </li>
                   ))}
                 </ul>
                 
-                <Separator className="my-8 bg-gray-300" />
+                <Separator className="my-6 bg-gray-300" />
                 
                 <p className="text-destructive text-sm font-bold flex items-center justify-center">
                   <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="lucide lucide-lock mr-2"><rect width="18" height="11" x="3" y="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
@@ -208,7 +208,7 @@ export default async function Home() {
 
                 <Separator className="my-4 bg-border" />
                 
-                <Button asChild size="lg" className="font-bold text-lg w-full bg-green-600 hover:bg-green-700 text-white cta-glow-green py-6 md:py-8 mb-4">
+                <Button asChild size="lg" className="font-bold text-base md:text-lg w-full bg-green-600 hover:bg-green-700 text-white cta-glow-green py-4 md:py-8 mb-4">
                   <Link href="#">GARANTIR O MEU AGORA!</Link>
                 </Button>
               </div>
@@ -223,6 +223,7 @@ export default async function Home() {
     
 
     
+
 
 
 
