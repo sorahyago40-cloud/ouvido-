@@ -83,7 +83,7 @@ export default async function Home() {
             {/* CTA Section */}
             <div className="flex justify-center pt-8">
               <Button asChild size="lg" className="font-bold text-base md:text-lg py-3 md:py-4 px-4 md:px-6 rounded-lg cta-glow-green bg-green-600 hover:bg-green-700 text-white">
-                <Link href="#price">GARANTIR MEU PACK AGORA!</Link>
+                <Link href="https://www.ggcheckout.com/checkout/v2/dd3YcDfmJ9793x2ccCRZ">GARANTIR MEU PACK AGORA!</Link>
               </Button>
             </div>
           </section>
@@ -190,9 +190,9 @@ export default async function Home() {
                   {price.benefits.map((benefit, i) => (
                     <li key={i} className="flex items-center">
                       {benefit.startsWith('BÔNUS:') ? (
-                        <Gift className="w-5 h-5 md:w-6 md:h-6 text-primary mr-2 md:mr-3 flex-shrink-0" />
+                        <Gift className="w-4 h-4 md:w-6 md:h-6 text-primary mr-2 md:mr-3 flex-shrink-0" />
                       ) : (
-                        <CheckCircle className="w-5 h-5 md:w-6 md:h-6 text-green-500 mr-2 md:mr-3 flex-shrink-0" />
+                        <CheckCircle className="w-4 h-4 md:w-6 md:h-6 text-green-500 mr-2 md:mr-3 flex-shrink-0" />
                       )}
                       <span className={`${benefit.startsWith('BÔNUS:') ? 'text-primary font-semibold' : 'font-semibold'}`}>{benefit}</span>
                     </li>
@@ -208,8 +208,8 @@ export default async function Home() {
 
                 <Separator className="my-4 bg-border" />
                 
-                <Button asChild size="lg" className="font-bold text-base md:text-lg w-full bg-green-600 hover:bg-green-700 text-white cta-glow-green py-3 md:py-8 mb-4">
-                  <Link href="#">GARANTIR O MEU AGORA!</Link>
+                <Button asChild size="lg" className="font-bold text-base md:text-lg w-full bg-green-600 hover:bg-green-700 text-white cta-glow-green py-3 md:py-4 mb-4">
+                  <Link href="https://www.ggcheckout.com/checkout/v2/dd3YcDfmJ9793x2ccCRZ">GARANTIR O MEU AGORA!</Link>
                 </Button>
               </div>
             </section>
@@ -223,6 +223,7 @@ export default async function Home() {
     
 
     
+
 
 
 
