@@ -104,7 +104,7 @@ body {
   }
 
   .animate-pulse-forward {
-    animation: pulse-forward 2.5s infinite ease-in-out;
+    animation: pulse-forward 4s infinite ease-in-out;
   }
 
 
@@ -119,6 +119,19 @@ body {
 
   .cta-glow-green {
     animation: glow-green 2s infinite;
+  }
+  
+  @keyframes glow-blue {
+    0%, 100% {
+      box-shadow: 0 0 20px 5px hsl(var(--primary) / 0.7);
+    }
+    50% {
+      box-shadow: 0 0 8px 2px hsl(var(--primary) / 0.4);
+    }
+  }
+
+  .cta-glow-blue {
+    animation: glow-blue 2.5s infinite ease-in-out;
   }
 
   @keyframes draw-line {

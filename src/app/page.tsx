@@ -179,7 +179,7 @@ export default async function Home() {
             </div>
           </div>
           <div className="pb-16 md:pb-24">
-            <section id="price" className="max-w-2xl mx-auto bg-card border rounded-2xl p-8 shadow-2xl animate-pulse-forward">
+            <section id="price" className="max-w-2xl mx-auto bg-card border rounded-2xl p-8 shadow-2xl animate-pulse-forward cta-glow-blue">
               <div className="text-center">
                 <p className="text-2xl font-bold">{price.subPrice}</p>
                 <p className="mt-1 text-8xl font-black text-accent">{price.mainPrice}</p>
@@ -223,5 +223,6 @@ export default async function Home() {
     
 
     
+
 
 
