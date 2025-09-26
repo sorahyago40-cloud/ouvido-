@@ -38,6 +38,7 @@ export default async function Home() {
                 opts={{
                   align: "start",
                   loop: true,
+                  dragFree: true,
                 }}
                 className="w-full max-w-sm md:max-w-2xl lg:max-w-4xl"
               >
@@ -223,3 +224,4 @@ export default async function Home() {
     
 
     
+
