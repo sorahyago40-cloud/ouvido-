@@ -104,7 +104,7 @@ body {
   }
 
   .animate-pulse-forward {
-    animation: pulse-forward 4s infinite ease-in-out;
+    animation: pulse-forward 2s infinite ease-in-out;
   }
 
 
