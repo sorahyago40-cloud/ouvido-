@@ -26,9 +26,11 @@ export type Module = {
 export const modules: Module[] = [
   {
     title: 'Módulo 1 – Método Prático para Desenvolver o Ouvido Musical',
-    description: 'Você vai aprender a treinar o ouvido de forma intuitiva, reconhecendo acordes, riffs, frases, solos e arranjos em qualquer estilo. Tudo direto na escuta, sem depender de cifras ou partituras, desenvolvendo uma percepção musical mais natural.',
+    description: '',
     iconUrl: 'https://i.postimg.cc/cL9W2hWS/metodo.png',
-    bulletPoints: []
+    bulletPoints: [
+      'Você vai aprender a treinar o ouvido de forma intuitiva, reconhecendo acordes, riffs, frases, solos e arranjos em qualquer estilo. Tudo direto na escuta, sem depender de cifras ou partituras, desenvolvendo uma percepção musical mais natural.'
+    ]
   },
   {
     title: 'Módulo 2 – Exercícios Progressivos que Funcionam em Qualquer Instrumento',
