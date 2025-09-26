@@ -11,7 +11,7 @@ export default async function Home() {
   return (
     <>
       {/* Hero Section */}
-      <section className="relative w-full">
+      <section className="relative w-full md:hidden">
         <Image
           src={heroContent.imageUrl}
           alt={heroContent.imageAlt}
@@ -221,5 +221,7 @@ export default async function Home() {
     </>
   );
 }
+
+    
 
     
