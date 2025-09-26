@@ -29,7 +29,8 @@ export const modules: Module[] = [
     description: '',
     iconUrl: 'https://i.postimg.cc/cL9W2hWS/metodo.png',
     bulletPoints: [
-      'Você vai aprender a treinar o ouvido de forma intuitiva, reconhecendo acordes, riffs, frases, solos e arranjos em qualquer estilo. Tudo direto na escuta, sem depender de cifras ou partituras, desenvolvendo uma percepção musical mais natural.'
+      'Você vai aprender a treinar o ouvido de forma intuitiva, reconhecendo acordes, riffs, frases, solos e arranjos em qualquer estilo.',
+      'Tudo direto na escuta, sem depender de cifras ou partituras, desenvolvendo uma percepção musical mais natural.'
     ]
   },
   {
