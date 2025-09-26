@@ -41,9 +41,12 @@ export const modules: Module[] = [
   },
   {
     title: 'Módulo 3 – Estufa de Percepção Auditiva na Prática',
-    description: 'Aqui a ideia é treinar o ouvido em profundidade, aprendendo a separar instrumentos dentro de uma faixa musical.\nVocê vai desenvolver sensibilidade para reconhecer timbres, frequências e intensidades, aplicando isso diretamente na prática, sem excesso de teoria.',
+    description: '',
     iconUrl: 'https://i.postimg.cc/RFFXvG9Q/percepcao-corrigido.png',
-    bulletPoints: []
+    bulletPoints: [
+        'Aqui a ideia é treinar o ouvido em profundidade, aprendendo a separar instrumentos dentro de uma faixa musical.',
+        'Você vai desenvolver sensibilidade para reconhecer timbres, frequências e intensidades, aplicando isso diretamente na prática, sem excesso de teoria.'
+    ]
   },
   {
     title: '🎼 Módulo 4 – Treinamento de Escuta com Músicas Reais',
