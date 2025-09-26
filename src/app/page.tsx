@@ -182,11 +182,11 @@ export default async function Home() {
             <section id="price" className="max-w-2xl mx-auto bg-card border rounded-2xl p-4 md:p-8 shadow-2xl animate-pulse-forward">
               <div className="text-center">
                 <p className="text-lg md:text-2xl font-bold">{price.subPrice}</p>
-                <p className="mt-1 text-6xl md:text-8xl font-black text-accent">{price.mainPrice}</p>
-                <p className="mt-2 text-lg md:text-2xl font-bold">{price.installments}</p>
+                <p className="mt-1 text-5xl md:text-8xl font-black text-accent">{price.mainPrice}</p>
+                <p className="mt-2 text-base md:text-2xl font-bold">{price.installments}</p>
                 <Separator className="my-4 bg-gray-300" />
                 
-                <ul className="mt-6 space-y-2 text-left max-w-md mx-auto text-sm md:text-base">
+                <ul className="mt-6 space-y-1 text-left max-w-md mx-auto text-sm md:text-base">
                   {price.benefits.map((benefit, i) => (
                     <li key={i} className="flex items-center">
                       {benefit.startsWith('BÔNUS:') ? (
@@ -208,7 +208,7 @@ export default async function Home() {
 
                 <Separator className="my-4 bg-border" />
                 
-                <Button asChild size="lg" className="font-bold text-base md:text-lg w-full bg-green-600 hover:bg-green-700 text-white cta-glow-green py-4 md:py-8 mb-4">
+                <Button asChild size="lg" className="font-bold text-base md:text-lg w-full bg-green-600 hover:bg-green-700 text-white cta-glow-green py-3 md:py-8 mb-4">
                   <Link href="#">GARANTIR O MEU AGORA!</Link>
                 </Button>
               </div>
@@ -223,6 +223,7 @@ export default async function Home() {
     
 
     
+
 
 
 
